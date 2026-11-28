@@ -26,6 +26,8 @@
   ],
   "vars": {
     "R17_STORAGE": "true",
+    "R21_GOLDEN_POLICY": "enabled",
+    "R21_GOLDEN_EFFECTIVE": "2026-12-05",
     "CF_ACCOUNT_ID": "5cf62cff0219727f2121253b3924f886",
     "TURNSTILE_SITE_KEY": "0x4AAAAAAGLNsW8c9WxZVAxQ",
   },

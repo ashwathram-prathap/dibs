@@ -1,7 +1,7 @@
 import { loadPool } from './pool';
 import { catalogMeta } from './catalog';
 import { FLOW_RULES, goldenCount, POOL_VERSION } from '../shared/flow-rules';
-export const GOLDEN_RULES_VERSION = 'r21-3pct-v1';
+export const GOLDEN_RULES_VERSION = 'r21-6pct-v1';
 export const wantsNewRules = (category: any) =>
   JSON.parse(category.source_json || '{}').goldenPolicy === GOLDEN_RULES_VERSION;
 const hash = async (text: string) =>
@@ -17,7 +17,8 @@ export async function prepareDayRules(category: any) {
   const reserved = new Set(meta.house.map((r: any) => r[0]));
   const eligible = pool.membership.flatMap((n, i) => (n === 1 && !reserved.has(i) ? [i] : []));
   // Small pools require an explicit policy review before scheduling; never inflate a draw.
-  if (eligible.length < 50) throw Error('Small golden pool needs review before scheduling');
+  if (eligible.length < FLOW_RULES.goldenMin)
+    throw Error('Small golden pool needs review before scheduling');
   const poolJson = JSON.stringify(eligible),
     eligibleDigest = await hash(poolJson);
   const policy = {
@@ -42,7 +43,7 @@ export function savedPolicy(saved: any) {
     p.version !== GOLDEN_RULES_VERSION ||
     p.bonus !== 50 ||
     p.count !== goldenCount(p.eligibleCount) ||
-    p.eligibleCount < 50
+    p.eligibleCount < FLOW_RULES.goldenMin
   )
     throw Error('Unknown or invalid committed rules');
   return p;

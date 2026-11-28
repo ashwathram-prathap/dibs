@@ -187,7 +187,7 @@ it('moves and swaps future days without changing a locked live day', async () =>
   expect((await admin('', { action: 'swap', date: dayAfter(now, -1), to })).status).toBe(422);
 });
 it('auto-picks empty and failed days at 48 hours, builds uploaded recipes and seals commitments', async () => {
-  const near = [0, 1, 2, 3]
+  const candidates = [0, 1, 2, 3]
     .map((i) => dayAfter(now, i))
     .filter(
       (d) =>
@@ -195,6 +195,16 @@ it('auto-picks empty and failed days at 48 hours, builds uploaded recipes and se
         d >= LAUNCH_DATE &&
         Date.parse(dropAt(d)) - Date.now() <= 48 * 3600000,
     );
+  const near: string[] = [];
+  for (const date of candidates) {
+    const committed = await db
+      .prepare(
+        'SELECT 1 FROM categories c JOIN daily_specials s ON s.category_id=c.id WHERE c.date=?',
+      )
+      .bind(date)
+      .first();
+    if (!committed) near.push(date);
+  }
   expect(near.length).toBeGreaterThan(0);
   for (const date of near)
     await db
@@ -225,7 +235,7 @@ it('auto-picks empty and failed days at 48 hours, builds uploaded recipes and se
     expect(proof.commitment).toMatch(/^[a-f0-9]{64}$/);
   }
 });
-it('removes an unplayed future day metadata and retains archived claims and certificates without index assets', async () => {
+it('preserves committed future metadata and archived claims and certificates without index assets', async () => {
   const date = dayAfter(now, 4);
   await admin('', { action: 'library', date, slug: 'countries' });
   for (let i = 0; i < 8; i++) {
@@ -238,10 +248,10 @@ it('removes an unplayed future day metadata and retains archived claims and cert
   }
   const row = await db.prepare('SELECT * FROM topic_schedule WHERE date=?').bind(date).first();
   expect(row.status).toBe('ready');
-  expect((await admin('', { action: 'clear', date })).status).toBe(200);
+  expect((await admin('', { action: 'clear', date })).status).toBe(422);
   expect(
     await db.prepare('SELECT * FROM categories WHERE id=?').bind(row.category_id).first(),
-  ).toBeNull();
+  ).not.toBeNull();
   const id = 'historic',
     past = '2020-01-01';
   await db

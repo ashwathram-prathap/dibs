@@ -1,3 +1,4 @@
+import { FLOW_RULES } from '../shared/flow-rules';
 import { useState, useEffect, type FormEvent } from 'react';
 import { api } from './api';
 import {
@@ -63,7 +64,15 @@ export function About({
             them so anyone can check they never changed.
           </p>
           <p>
-            Each night during launch week we post a clue to one golden ticket. The rest stay secret.
+            A clue appears during launch week and on days using the new golden rules. The rest stay
+            secret.
+          </p>
+          <h3>When do golden tickets change?</h3>
+          <p>
+            From the December 5, 2026 category, golden tickets use {FLOW_RULES.goldenFraction * 100}
+            % of the eligible nameable pool, rounded and limited to {FLOW_RULES.goldenMin}–
+            {FLOW_RULES.goldenMax} tickets, with a +{FLOW_RULES.goldenBonus} bonus. Earlier
+            committed days keep their original counts and +100 bonus.
           </p>
           <h3>How do points work?</h3>
           <p>

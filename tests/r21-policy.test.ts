@@ -58,7 +58,7 @@ it('pins count/bonus/pool digest before first commitment, retains exact v1 hash 
       slug: 'animals',
       date: '2099-12-05',
       drop_at: '2099-12-06T02:00:00Z',
-      source_json: JSON.stringify({ staticCatalog: meta, goldenPolicy: 'r21-3pct-v1' }),
+      source_json: JSON.stringify({ staticCatalog: meta, goldenPolicy: 'r21-6pct-v1' }),
     };
     const saved = await ensureSpecials(f.env, c),
       policy = savedPolicy(saved)!;
@@ -107,7 +107,7 @@ it('fails closed for late new policies and malformed persisted rules', async () 
         id: 'late',
         date: '2020-01-01',
         drop_at: '2020-01-01T00:00:00Z',
-        source_json: JSON.stringify({ staticCatalog: meta, goldenPolicy: 'r21-3pct-v1' }),
+        source_json: JSON.stringify({ staticCatalog: meta, goldenPolicy: 'r21-6pct-v1' }),
       }),
     ).rejects.toThrow('pre-opening');
     expect(() =>

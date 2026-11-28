@@ -1,8 +1,12 @@
-import { assertProductionWindow } from '../shared/release-window';
-if (process.argv.includes('--production')) assertProductionWindow();
+import { assertProductionWindow, assertR21ProductionWindow } from '../shared/release-window';
+if (process.argv.includes('--production')) {
+  if (process.argv.includes('--round21')) assertR21ProductionWindow();
+  else assertProductionWindow();
+}
 import { deploymentBlocked, R19H_GO_NO_GO } from '../shared/deploy-window';
-const stage =
-  process.argv.includes('--round20') || process.argv.includes('--round21')
+const stage = process.argv.includes('--round21')
+  ? 'r21'
+  : process.argv.includes('--round20')
     ? 'r20'
     : process.argv.includes('--round19i')
       ? 'r19i'

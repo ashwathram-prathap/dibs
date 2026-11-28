@@ -5,6 +5,7 @@ import { dropAt, registryDate, validDate } from './domain';
 import { closeAt, ensureSpecials } from './specials';
 import { dayAfter, chooseTopic, leadTime, type CalendarDay, type Topic } from '../shared/calendar';
 import { deploymentBlocked } from '../shared/deploy-window';
+import { eveningFreeze } from '../shared/release-window';
 const json = (data: any, status = 200) =>
   Response.json(data, { status, headers: { 'cache-control': 'no-store' } });
 const stamp = () => new Date().toISOString();
@@ -63,6 +64,12 @@ async function mutable(env: Env, date: string, revision?: number, newTopic = fal
   if (revision !== undefined && (d?.revision || 0) !== revision)
     throw Error('This day changed. Refresh the calendar and try again.');
   if (d?.category_id) {
+    if (
+      await env.DB.prepare('SELECT 1 FROM daily_specials WHERE category_id=?')
+        .bind(d.category_id)
+        .first()
+    )
+      throw Error('Committed register is immutable; choose a new day.');
     const c = await env.DB.prepare(
       'SELECT drop_at,(SELECT COUNT(*) FROM claims WHERE category_id=c.id) claims FROM categories c WHERE id=?',
     )
@@ -75,6 +82,12 @@ async function mutable(env: Env, date: string, revision?: number, newTopic = fal
 }
 async function releaseCategory(env: Env, d?: CalendarDay | null) {
   if (!d?.category_id) return;
+  if (
+    await env.DB.prepare('SELECT 1 FROM daily_specials WHERE category_id=?')
+      .bind(d.category_id)
+      .first()
+  )
+    throw Error('Committed register is immutable; choose a new day.');
   const c = await env.DB.prepare(
     'SELECT drop_at,(SELECT COUNT(*) FROM claims WHERE category_id=c.id) claims,(SELECT COUNT(*) FROM strikes WHERE category_id=c.id) strikes FROM categories c WHERE id=?',
   )
@@ -197,7 +210,11 @@ async function buildDay(env: Env, d: CalendarDay) {
       JSON.stringify({
         staticCatalog: manifest,
         coverage: JSON.parse(topic.coverage_json),
-        ...(env.R21_GOLDEN_POLICY === 'enabled' ? { goldenPolicy: GOLDEN_RULES_VERSION } : {}),
+        ...(env.R21_GOLDEN_POLICY === 'enabled' &&
+        env.R21_GOLDEN_EFFECTIVE &&
+        d.date >= env.R21_GOLDEN_EFFECTIVE
+          ? { goldenPolicy: GOLDEN_RULES_VERSION }
+          : {}),
       }),
       d.date,
       dropAt(d.date),
@@ -232,7 +249,11 @@ async function importExisting(env: Env) {
     .run();
 }
 export async function calendarTick(env: Env) {
-  if (env.STAGING !== 'true' && deploymentBlocked(Date.now(), 'part-b')) return { frozen: true };
+  if (
+    env.STAGING !== 'true' &&
+    (eveningFreeze(Date.now()) || deploymentBlocked(Date.now(), 'part-b'))
+  )
+    return { frozen: true };
   await importExisting(env);
   const all = await rows(env),
     topics = await library(env),
@@ -327,6 +348,8 @@ export async function calendarRoute(req: Request, env: Env, path: string) {
         })),
       });
     if (req.method !== 'POST') return json({ message: 'Use POST for calendar changes.' }, 405);
+    if (env.STAGING !== 'true' && eveningFreeze(Date.now()))
+      return json({ message: 'Calendar changes resume at 11 PM Toronto time.' }, 409);
     if (Number(req.headers.get('content-length') || 0) > 100000)
       return json({ message: 'Calendar form too large.' }, 413);
     const text = await req.text();

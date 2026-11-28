@@ -1,4 +1,4 @@
-import { releaseBlocked } from './release-window';
+import { releaseBlocked, r21ReleaseBlocked } from './release-window';
 /** R19H production cutoff and latest go/no-go (Tue Nov 24, 2026, Toronto time). */
 export const R19H_CUTOFF = Date.parse('2026-11-24T17:00:00-05:00');
 export const R19H_GO_NO_GO = Date.parse('2026-11-24T16:00:00-05:00');
@@ -19,7 +19,8 @@ export function deploymentBlocked(
     | 'r20'
     | 'r21' = 'base',
 ): boolean {
-  if (stage === 'r20' || stage === 'r21') return releaseBlocked(now);
+  if (stage === 'r21') return r21ReleaseBlocked(now);
+  if (stage === 'r20') return releaseBlocked(now);
   if (stage === 'r19i')
     // R19I (owner, Tue Nov 24, 6:17 AM ET): production only before 5:00 PM ET that day,
     // never inside the daily 8:30–10 PM freeze. Applies to every mutation, rollback included.

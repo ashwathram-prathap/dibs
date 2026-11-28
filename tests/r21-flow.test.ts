@@ -44,11 +44,11 @@ it('clamps owner golden policy without fabricating candidates', () => {
   for (const [eligible, count] of [
     [0, 0],
     [7, 7],
-    [100, 50],
-    [1667, 50],
-    [2990, 90],
-    [3334, 100],
-    [100000, 100],
+    [100, 100],
+    [1667, 100],
+    [2990, 179],
+    [3334, 200],
+    [100000, 200],
   ])
     expect(goldenCount(eligible)).toBe(count);
   expect(() => goldenCount(NaN)).toThrow();

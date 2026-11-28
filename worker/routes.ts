@@ -48,6 +48,7 @@ export interface Env {
   DB: D1Database;
   R17_STORAGE?: string;
   R21_GOLDEN_POLICY?: string;
+  R21_GOLDEN_EFFECTIVE?: string;
   DAY_REGISTRY?: DurableObjectNamespace;
   STAGING?: string;
   NTFY_TOPIC?: string;

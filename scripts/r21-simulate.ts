@@ -99,7 +99,7 @@ for (const category of categories.results) {
 }
 mkdirSync('review/r21-flow', { recursive: true });
 writeFileSync(
-  'review/r21-flow/simulation.json',
+  'review/r21-flow/ship-simulation.json',
   JSON.stringify(
     {
       at: new Date().toISOString(),
@@ -111,4 +111,6 @@ writeFileSync(
     2,
   ),
 );
-console.log(results.map(({ queryCost, ...r }) => r));
+console.log(
+  'Simulation complete: two closed nights, 1,000 draws each; review/r21-flow/ship-simulation.json',
+);
