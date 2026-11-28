@@ -1,3 +1,4 @@
+import { claimStampLabel, rarityTier, tierRank, tierCopy } from '../shared/flow-rules';
 import { claimScore } from '../shared/claim-copy';
 import { SHARE_INVITATION } from '../shared/copy';
 import { editionLabel } from '../shared/sharing';
@@ -20,9 +21,27 @@ import {
 } from '../shared/brand';
 import { fitText, fitLine } from '../shared/typography';
 // Canvas avoids Safari's SVG foreignObject restrictions. Font faces are self-hosted.
-export async function exportCertificate(claim: Claim, story: boolean, hideAnswers = false) {
+function offStamp(c: CanvasRenderingContext2D, x: number, y: number, size = 24) {
+  c.save();
+  c.translate(x, y);
+  c.rotate((-3 * Math.PI) / 180);
+  c.strokeStyle = c.fillStyle = '#B93420';
+  c.lineWidth = 2;
+  c.font = `900 ${size}px Archivo`;
+  c.textAlign = 'left';
+  const width = c.measureText('OFF THE REGISTER').width;
+  c.strokeRect(-5, -size, width + 10, size + 10);
+  c.fillText('OFF THE REGISTER', 0, 0);
+  c.restore();
+}
+export async function exportCertificate(
+  claim: Claim,
+  story: boolean,
+  hideAnswers = false,
+  title?: DayFile['title'],
+) {
   claim = cleanStoredHandles(claim);
-  if (hideAnswers || claim.concealed) claim = { ...claim, display: 'SEALED' };
+  if (hideAnswers || claim.concealed) claim = { ...claim, display: 'SEALED', concealed: true };
   const dark = document.documentElement.dataset.theme === 'dark';
   const ink = dark ? '#F1ECE2' : '#1A1A17',
     paper = dark ? '#1F1E18' : '#F1ECE2';
@@ -98,6 +117,8 @@ export async function exportCertificate(claim: Claim, story: boolean, hideAnswer
   text(claim.category_name, 80, y + 38, 20);
   formText(c, 'date', claim.category_date, 820, y + 38);
   line(y + 65);
+  if (!claim.concealed && rarityTier(claim.percentile, claim.pool) === 'Off the register')
+    offStamp(c, 400, y + 45, 22);
   const holder = y + 120;
   formText(c, 'label', 'Held by', 80, holder);
   c.font = '600 42px "Instrument Sans"';
@@ -126,7 +147,8 @@ export async function exportCertificate(claim: Claim, story: boolean, hideAnswer
       c,
       claim.percentile == null
         ? 'Standard score (no readership data for this answer)'
-        : rarityLabel(claim.percentile, claim.category_slug || claim.category_name),
+        : tierCopy(claim) ||
+            rarityLabel(claim.percentile, claim.category_slug || claim.category_name),
       80,
       h - 392,
       920,
@@ -147,18 +169,12 @@ export async function exportCertificate(claim: Claim, story: boolean, hideAnswer
   c.fillStyle = ink;
   c.font = '400 24px "Instrument Sans"';
   c.fillStyle = claim.golden ? (dark ? '#e7c86b' : '#7A5C14') : ink;
-  c.fillText(
-    claim.golden
-      ? 'Golden ticket'
-      : claim.percentile != null && claim.obscurity && claim.obscurity >= 4
-        ? 'Deep cut'
-        : 'Registered',
-    0,
-    61,
-  );
+  c.fillText(claimStampLabel(claim), 0, 61);
   c.restore();
   line(h - 120);
-  text(`One of ${claim.total_registrable.toLocaleString()}. Only one yours.`, 80, h - 80, 17);
+  text(`Accepted catalog: ${claim.total_registrable.toLocaleString()} answers.`, 80, h - 80, 17);
+  if (title)
+    fitCanvasLine(c, title.name + (title.provisional ? ' · so far' : ''), 80, h - 180, 920, 28);
   fitCanvasLine(c, `${PUBLIC_HOST}/c/${claim.id}`, 80, h - 52, 920, 17);
   fitCanvasLine(c, SHARE_INVITATION, 80, h - 148, 920, 23);
   return canvasFile(
@@ -250,7 +266,11 @@ async function drawCurve(
 
 export function summaryText(file: DayFile, category: Category, hideAnswers = false) {
   const answers = hideAnswers ? [] : (file.claims || []).filter((c) => !c.concealed && c.display);
-  return `${editionLabel(category.date)} · ${category.name}${answers.length ? ' · ' + answers.map((c) => `${c.display} (${claimScore(c)})`).join(', ') : ''} · ${file.points ?? 0} pts${file.rank ? ` · #${file.rank} of ${file.players} players today` : ''}. ${PUBLIC_HOST}`;
+  const best = answers
+    .map((c) => rarityTier(c.percentile, c.pool))
+    .filter((t) => tierRank(t) >= 0)
+    .sort((a, b) => tierRank(b) - tierRank(a))[0];
+  return `${editionLabel(category.date)} · ${category.name}${file.title ? ' · ' + file.title.name + (file.title.provisional ? ' so far' : '') : ''}${best ? ' · ' + best : ''}${answers.length ? ' · ' + answers.map((c) => `${c.display} (${claimScore(c)})`).join(', ') : ''} · ${file.points ?? 0} pts${file.rank ? ` · #${file.rank} of ${file.players} players today` : ''}. ${PUBLIC_HOST}`;
 }
 export async function exportSummary(
   file: DayFile,
@@ -320,7 +340,18 @@ export async function exportSummary(
     24,
   );
   c.fillStyle = golden ? gold : ink;
-  fitCanvasLine(c, golden ? 'Golden ticket found' : 'File closed.', 80, 485, 920, 26);
+  fitCanvasLine(
+    c,
+    file.title
+      ? file.title.name + (file.title.provisional ? ' · so far' : '')
+      : golden
+        ? 'Golden ticket found'
+        : 'File closed.',
+    80,
+    485,
+    920,
+    26,
+  );
   const rows = guesses(file),
     rowHeight = Math.min(76, (h - 840) / Math.max(1, rows.length));
   rows.forEach((event, i) => {
@@ -333,13 +364,18 @@ export async function exportSummary(
     formText(c, 'number', String(i + 1).padStart(2, '0'), 80, y + 31, 22);
     c.fillStyle = isGold ? gold : red;
     if (event.kind === 'dibs') c.fillRect(130, y + 13, 20, 20);
+    else {
+      c.strokeStyle = ink;
+      c.lineWidth = 2;
+      c.strokeRect(130, y + 13, 20, 20);
+    }
     const answer = !hideAnswers && claim && !claim.concealed ? claim.display : 'Claim';
     c.fillStyle = isGold ? gold : ink;
     fitCanvasLine(
       c,
       event.kind === 'strike'
-        ? 'Strike · −10'
-        : `${answer}${claim ? ` · ${claim.points ?? 0} points` : ''}${isGold ? ' · Golden ticket · +100' : ''}`,
+        ? 'Strike · −10 points'
+        : `${answer}${claim ? ` · ${claim.points ?? 0} points` : ''}${isGold ? ` · Golden ticket · +${claim?.bonus ?? 100}` : ''}`,
       175,
       y + 31,
       825,
@@ -347,7 +383,14 @@ export async function exportSummary(
       '"Instrument Sans"',
       600,
     );
-    if (claim && !claim.concealed)
+    if (
+      !hideAnswers &&
+      claim &&
+      !claim.concealed &&
+      rarityTier(claim.percentile, claim.pool) === 'Off the register'
+    )
+      offStamp(c, 700, y + 61, 19);
+    if (!hideAnswers && claim && !claim.concealed)
       fitCanvasLine(
         c,
         (claim.bonus
@@ -355,10 +398,11 @@ export async function exportSummary(
           : '') +
           (claim.percentile == null
             ? 'Standard score (no readership data for this answer)'
-            : rarityLabel(claim.percentile, claim.category_slug || claim.category_name)),
+            : tierCopy(claim) ||
+              rarityLabel(claim.percentile, claim.category_slug || claim.category_name)),
         175,
         y + 60,
-        825,
+        rarityTier(claim.percentile, claim.pool) === 'Off the register' ? 500 : 825,
         22,
       );
   });
@@ -449,12 +493,12 @@ async function paintPaper(c: CanvasRenderingContext2D, paper: string) {
 
 export function certificateText(
   claim: Claim,
-  score?: Pick<DayFile, 'points' | 'rank' | 'players'>,
+  score?: Pick<DayFile, 'points' | 'rank' | 'players' | 'title'>,
   hideAnswers = false,
 ) {
   const result =
     !hideAnswers && !claim.concealed
-      ? `${claim.display} · ${claimScore(claim)}`
+      ? `${claim.display} · ${rarityTier(claim.percentile, claim.pool) === 'Off the register' ? 'Off the register · ' : ''}${claimScore(claim)}`
       : `${claim.points ?? 0} points`;
-  return `${editionLabel(claim.category_date)} · ${claim.category_name} · ${result}${score?.rank ? ` · #${score.rank} of ${score.players} players today` : ''}. ${PUBLIC_HOST}`;
+  return `${editionLabel(claim.category_date)} · ${claim.category_name}${score?.title ? ' · ' + score.title.name + (score.title.provisional ? ' so far' : '') : ''} · ${result}${score?.rank ? ` · #${score.rank} of ${score.players} players today` : ''}. ${PUBLIC_HOST}`;
 }
