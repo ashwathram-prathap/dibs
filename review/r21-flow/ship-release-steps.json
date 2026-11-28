@@ -1,0 +1,72 @@
+[
+  {
+    "name": "Read nonsecret production commitment metadata",
+    "passed": true,
+    "at": "2026-11-28T20:45:05.059Z"
+  },
+  {
+    "name": "Read nonsecret production commitment metadata",
+    "passed": true,
+    "at": "2026-11-28T20:45:05.720Z"
+  },
+  {
+    "name": "Capture original production IDs",
+    "passed": true,
+    "at": "2026-11-28T20:45:07.285Z"
+  },
+  {
+    "name": "Private D1 backup",
+    "passed": true,
+    "at": "2026-11-28T20:45:09.436Z"
+  },
+  {
+    "name": "Apply additive immutable day-rules table",
+    "passed": true,
+    "at": "2026-11-28T20:45:11.508Z"
+  },
+  {
+    "name": "Publish practice-proven production Pages and immutable assets",
+    "passed": true,
+    "at": "2026-11-28T20:45:24.646Z"
+  },
+  {
+    "name": "Verify served production assets",
+    "passed": true,
+    "at": "2026-11-28T20:45:26.533Z"
+  },
+  {
+    "name": "Capture compatible Pages recovery",
+    "passed": true,
+    "at": "2026-11-28T20:45:27.917Z"
+  },
+  {
+    "name": "Upload compatible recovery Worker",
+    "passed": true,
+    "at": "2026-11-28T20:45:39.917Z"
+  },
+  {
+    "name": "Upload candidate Worker",
+    "passed": true,
+    "at": "2026-11-28T20:45:53.039Z"
+  },
+  {
+    "name": "Activate verified R21 Worker",
+    "passed": true,
+    "at": "2026-11-28T20:45:55.287Z"
+  },
+  {
+    "name": "Read-only production smoke",
+    "passed": true,
+    "at": "2026-11-28T20:46:30.246Z"
+  },
+  {
+    "name": "Deploy compatible R21 recovery",
+    "passed": true,
+    "at": "2026-11-28T20:46:33.607Z"
+  },
+  {
+    "name": "Read-only compatible recovery smoke",
+    "passed": true,
+    "at": "2026-11-28T20:47:07.595Z"
+  }
+]

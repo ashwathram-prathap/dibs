@@ -1,0 +1,49 @@
+{
+  "at": "2026-11-28T20:48:10.625Z",
+  "passed": true,
+  "readOnly": true,
+  "proofs": [
+    {
+      "date": "2026-11-28",
+      "commitment": "1bdb0a62ddc007d68dcec40b125a81421afa8df8aa36a048bc6978c780e4473c",
+      "policyDigest": null,
+      "committedAt": "2026-11-24T05:01:07.855Z"
+    },
+    {
+      "date": "2026-11-29",
+      "commitment": "ed0caf8c886480e8f18efd01b5ca2192f425965b8036363de312a7ec0968764c",
+      "policyDigest": null,
+      "committedAt": "2026-11-23T02:00:07.320Z"
+    },
+    {
+      "date": "2026-11-30",
+      "commitment": "63df1de57ce791bb27a3b3110075b5186ff1b911834af8056c5c611b01977077",
+      "policyDigest": null,
+      "committedAt": "2026-11-24T05:02:07.334Z"
+    },
+    {
+      "date": "2026-12-01",
+      "commitment": "822b6b5940f22095e962cb4b1f104aeef4def704a22a2e259ac2b5ea4b53c1f2",
+      "policyDigest": null,
+      "committedAt": "2026-11-25T02:00:07.796Z"
+    },
+    {
+      "date": "2026-12-02",
+      "commitment": "efb6205dccc06c14b136a318a5a6d4058f38770e6d01fa0ca4cd9fdcd865bae6",
+      "policyDigest": null,
+      "committedAt": "2026-11-26T02:00:07.151Z"
+    },
+    {
+      "date": "2026-12-03",
+      "commitment": "b1601df1738a82e1d6ffb32b6256068e7e7aa18ee992d6b682d75ce78d1f2b3e",
+      "policyDigest": null,
+      "committedAt": "2026-11-27T02:00:06.865Z"
+    },
+    {
+      "date": "2026-12-04",
+      "commitment": "aec7fee31ec68d427dee89d66cdb98875b7a69a9e3cf429b6df657d923ce5ebe",
+      "policyDigest": null,
+      "committedAt": "2026-11-28T02:00:07.204Z"
+    }
+  ]
+}

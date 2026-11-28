@@ -1,0 +1,102 @@
+{
+  "passed": true,
+  "at": "2026-11-28T20:48:12.422Z",
+  "commit": "7dae83d132ca074e1c2a336e071c252d4557744e",
+  "deployment": {
+    "at": "2026-11-28T20:48:11.719Z",
+    "pages": "ebcac7da-a609-4f6a-b0ca-0f183493157b",
+    "workerVersion": "2cd9993a-ba2a-4060-a780-5225a1a8e0b5",
+    "workerDeployment": "5d14c834-73be-4127-b0cc-b1482f8ae424",
+    "production": true
+  },
+  "recovery": {
+    "at": "2026-11-28T20:45:53.039Z",
+    "pages": "ebcac7da-a609-4f6a-b0ca-0f183493157b",
+    "workerVersion": "2cd9993a-ba2a-4060-a780-5225a1a8e0b5",
+    "candidateVersion": "a2aa8e73-ca12-4be8-9df0-64d620663b1e",
+    "policy": "r21-6pct-v1",
+    "effectiveDate": "2026-12-05",
+    "neverUseR20AfterActivation": true,
+    "liveWorkerVersion": "2cd9993a-ba2a-4060-a780-5225a1a8e0b5",
+    "alternateCompatibleVersion": "a2aa8e73-ca12-4be8-9df0-64d620663b1e",
+    "scope": "Both R21 versions use the same verified source/config; never use the R20 IDs after policy activation."
+  },
+  "effectiveGoldenDate": "2026-12-05",
+  "priorCommitmentsPreserved": 12,
+  "backup": "20261128T204507Z: export complete",
+  "steps": [
+    {
+      "name": "Read nonsecret production commitment metadata",
+      "passed": true,
+      "at": "2026-11-28T20:45:05.059Z"
+    },
+    {
+      "name": "Read nonsecret production commitment metadata",
+      "passed": true,
+      "at": "2026-11-28T20:45:05.720Z"
+    },
+    {
+      "name": "Capture original production IDs",
+      "passed": true,
+      "at": "2026-11-28T20:45:07.285Z"
+    },
+    {
+      "name": "Private D1 backup",
+      "passed": true,
+      "at": "2026-11-28T20:45:09.436Z"
+    },
+    {
+      "name": "Apply additive immutable day-rules table",
+      "passed": true,
+      "at": "2026-11-28T20:45:11.508Z"
+    },
+    {
+      "name": "Publish practice-proven production Pages and immutable assets",
+      "passed": true,
+      "at": "2026-11-28T20:45:24.646Z"
+    },
+    {
+      "name": "Verify served production assets",
+      "passed": true,
+      "at": "2026-11-28T20:45:26.533Z"
+    },
+    {
+      "name": "Capture compatible Pages recovery",
+      "passed": true,
+      "at": "2026-11-28T20:45:27.917Z"
+    },
+    {
+      "name": "Upload compatible recovery Worker",
+      "passed": true,
+      "at": "2026-11-28T20:45:39.917Z"
+    },
+    {
+      "name": "Upload candidate Worker",
+      "passed": true,
+      "at": "2026-11-28T20:45:53.039Z"
+    },
+    {
+      "name": "Activate verified R21 Worker",
+      "passed": true,
+      "at": "2026-11-28T20:45:55.287Z"
+    },
+    {
+      "name": "Read-only production smoke",
+      "passed": true,
+      "at": "2026-11-28T20:46:30.246Z"
+    },
+    {
+      "name": "Deploy compatible R21 recovery",
+      "passed": true,
+      "at": "2026-11-28T20:46:33.607Z"
+    },
+    {
+      "name": "Read-only compatible recovery smoke",
+      "passed": true,
+      "at": "2026-11-28T20:47:07.595Z"
+    }
+  ],
+  "finalization": "Candidate and compatible recovery smoke passed. A release-script key-order assertion triggered compatible recovery after candidate smoke; corrected proof check passed read-only. The recovery is the same verified R21 source/config, and remains live. No R20 rollback and no test-suite replay during finalization.",
+  "publicProofs": 7,
+  "livePolicyBindingVerified": true
+}

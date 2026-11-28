@@ -1,3 +1,9 @@
+# R21 shipped — November 28, 2026
+
+R21 is verified live and tagged `r21-flow-done`. Golden policy is 6% of eligible answers, limited to 100–200, +50, effective December 5. Existing commitments are unchanged. Final coverage: 312 unit/API checks, 1,296 browser/device cases, 36 final production smoke checks; Firefox is now verified locally. See [SHIP-REPORT.md](SHIP-REPORT.md) for live/recovery IDs, the operational recovery, exact evidence and remaining physical-device/future-observation follow-ups.
+
+The earlier practice-only status below is historical and superseded by the ship report.
+
 # R21 practice only — no production release
 
 Production remains R20. Branch `r21-flow-practice` contains the implementation; `deployment.json` records the practice Pages/Worker IDs after application rollback and forward recovery. No production migration, policy activation, schedule change or r21-flow-done tag.

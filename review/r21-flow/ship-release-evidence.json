@@ -1,0 +1,191 @@
+{
+  "at": "2026-11-28T20:45:09.436Z",
+  "commit": "7dae83d132ca074e1c2a336e071c252d4557744e",
+  "effectiveGoldenDate": "2026-12-05",
+  "original": {
+    "at": "2026-11-28T20:45:07.262Z",
+    "pages": "54bd068b-1f55-4943-ab2f-35427c5fd085",
+    "workerVersion": "7716b29e-31b0-44e1-9a29-85c521cb838b",
+    "workerDeployment": "58a3dd08-ccdb-4a5b-9d13-8759130dd0b6",
+    "production": true
+  },
+  "pagesDigest": "5f5318a2f2c38a1dbf9ffb6ae953c6327d1cce8b566b3c7aac7e26ee69571405",
+  "workerSourceDigest": "1caecabcc773dffbbbdc8284e803b544ae73193733ddb706ed2351976902678e",
+  "schemaDigest": "c81c281b9d78d588aa7acd5c39a4f559d8370a54a203f465bfa60e1c551d582c",
+  "backup": "20261128T204507Z: export complete",
+  "journalRecovery": "Application-only recovery retains DAY_REGISTRY namespace and durable journal; D1 export includes mirrored checkpoints. No D1 restore over player progress. Full journal-loss RTO/RPO remains inherited follow-up.",
+  "priorCommitments": [
+    {
+      "id": "actors",
+      "date": "2026-11-27",
+      "slug": "actors",
+      "status": "approved",
+      "drop_at": "2026-11-28T02:00:00.000Z",
+      "commitment": "070b7cd3bbe850e63f56c6d6ca45ff84a933f25ac79e6f0787fd75253ea3ed2a",
+      "committed_at": "2026-11-22T10:51:11.263Z",
+      "goldenCount": 10
+    },
+    {
+      "id": "animals",
+      "date": "2026-11-23",
+      "slug": "animals",
+      "status": "approved",
+      "drop_at": "2026-11-24T02:00:00.000Z",
+      "commitment": "ffee0e86945ad3637051510e974ebccbc04a7a3302f1ba983f06ab03a7d86ca6",
+      "committed_at": "2026-11-22T10:51:09.743Z",
+      "goldenCount": 10
+    },
+    {
+      "id": "birds",
+      "date": "2026-11-25",
+      "slug": "birds",
+      "status": "approved",
+      "drop_at": "2026-11-26T02:00:00.000Z",
+      "commitment": "34e0125649c89974c403bd5ce3c89fbe13eb0413b30b2f0815b14feace099fac",
+      "committed_at": "2026-11-22T06:16:08.154Z",
+      "goldenCount": 10
+    },
+    {
+      "id": "day-2026-11-26",
+      "date": "2026-11-26",
+      "slug": "foods",
+      "status": "approved",
+      "drop_at": "2026-11-27T02:00:00.000Z",
+      "commitment": "501545a1945901a865bd5469c324a21cd67250061dbc67dfc19325e752479673",
+      "committed_at": "2026-11-24T05:00:07.834Z",
+      "goldenCount": 10
+    },
+    {
+      "id": "day-2026-11-28",
+      "date": "2026-11-28",
+      "slug": "cities",
+      "status": "approved",
+      "drop_at": "2026-11-29T02:00:00.000Z",
+      "commitment": "1bdb0a62ddc007d68dcec40b125a81421afa8df8aa36a048bc6978c780e4473c",
+      "committed_at": "2026-11-24T05:01:07.855Z",
+      "goldenCount": 10
+    },
+    {
+      "id": "day-2026-11-29",
+      "date": "2026-11-29",
+      "slug": "countries",
+      "status": "approved",
+      "drop_at": "2026-11-30T02:00:00.000Z",
+      "commitment": "ed0caf8c886480e8f18efd01b5ca2192f425965b8036363de312a7ec0968764c",
+      "committed_at": "2026-11-23T02:00:07.320Z",
+      "goldenCount": 10
+    },
+    {
+      "id": "day-2026-11-30",
+      "date": "2026-11-30",
+      "slug": "films",
+      "status": "approved",
+      "drop_at": "2026-12-01T02:00:00.000Z",
+      "commitment": "63df1de57ce791bb27a3b3110075b5186ff1b911834af8056c5c611b01977077",
+      "committed_at": "2026-11-24T05:02:07.334Z",
+      "goldenCount": 3
+    },
+    {
+      "id": "day-2026-12-01",
+      "date": "2026-12-01",
+      "slug": "songs",
+      "status": "approved",
+      "drop_at": "2026-12-02T02:00:00.000Z",
+      "commitment": "822b6b5940f22095e962cb4b1f104aeef4def704a22a2e259ac2b5ea4b53c1f2",
+      "committed_at": "2026-11-25T02:00:07.796Z",
+      "goldenCount": 3
+    },
+    {
+      "id": "day-2026-12-02",
+      "date": "2026-12-02",
+      "slug": "islands",
+      "status": "approved",
+      "drop_at": "2026-12-03T02:00:00.000Z",
+      "commitment": "efb6205dccc06c14b136a318a5a6d4058f38770e6d01fa0ca4cd9fdcd865bae6",
+      "committed_at": "2026-11-26T02:00:07.151Z",
+      "goldenCount": 3
+    },
+    {
+      "id": "day-2026-12-03",
+      "date": "2026-12-03",
+      "slug": "bands",
+      "status": "approved",
+      "drop_at": "2026-12-04T02:00:00.000Z",
+      "commitment": "b1601df1738a82e1d6ffb32b6256068e7e7aa18ee992d6b682d75ce78d1f2b3e",
+      "committed_at": "2026-11-27T02:00:06.865Z",
+      "goldenCount": 3
+    },
+    {
+      "id": "day-2026-12-04",
+      "date": "2026-12-04",
+      "slug": "fruits-vegetables",
+      "status": "approved",
+      "drop_at": "2026-12-05T02:00:00.000Z",
+      "commitment": "aec7fee31ec68d427dee89d66cdb98875b7a69a9e3cf429b6df657d923ce5ebe",
+      "committed_at": "2026-11-28T02:00:07.204Z",
+      "goldenCount": 3
+    },
+    {
+      "id": "plants",
+      "date": "2026-11-24",
+      "slug": "plants",
+      "status": "approved",
+      "drop_at": "2026-11-25T02:00:00.000Z",
+      "commitment": "5500df8948e0f2f8c54c3c7c2693ba548d8e2ab18615e675f44725e09ecd4384",
+      "committed_at": "2026-11-22T06:16:06.620Z",
+      "goldenCount": 10
+    }
+  ],
+  "verification": {
+    "at": "2026-11-28T20:44:59.921Z",
+    "passed": true,
+    "typecheck": true,
+    "unit": {
+      "passed": 312,
+      "failed": 0,
+      "initialFailed": 2
+    },
+    "browser": {
+      "passed": 1296,
+      "failed": 0,
+      "initialPassed": 1148,
+      "initialFailed": 148,
+      "flaky": 0
+    },
+    "matrixRuns": 1,
+    "workerSourceDigest": "1caecabcc773dffbbbdc8284e803b544ae73193733ddb706ed2351976902678e",
+    "evidence": [
+      "ship-unit-initial.json",
+      "ship-unit-repaired.json",
+      "ship-policy-final.json",
+      "ship-browser-tests.json",
+      "ship-onboarding-repaired.json",
+      "ship-firefox-isolated-probe.json",
+      "ship-firefox-repairs.json"
+    ],
+    "budget": "One full verify.sh matrix. Only failed browser specs/cases and focused changed policy specs rerun. All initial failures retained.",
+    "firefox": "macOS app-data isolated inside project via CFFIXED_USER_HOME; personal browser data untouched."
+  },
+  "steps": [
+    {
+      "name": "Read nonsecret production commitment metadata",
+      "passed": true,
+      "at": "2026-11-28T20:45:05.059Z"
+    },
+    {
+      "name": "Read nonsecret production commitment metadata",
+      "passed": true,
+      "at": "2026-11-28T20:45:05.720Z"
+    },
+    {
+      "name": "Capture original production IDs",
+      "passed": true,
+      "at": "2026-11-28T20:45:07.285Z"
+    },
+    {
+      "name": "Private D1 backup",
+      "passed": true,
+      "at": "2026-11-28T20:45:09.436Z"
+    }
+  ]
+}

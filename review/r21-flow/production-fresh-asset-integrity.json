@@ -1,0 +1,127 @@
+{
+  "at": "2026-11-28T20:45:26.512Z",
+  "passed": true,
+  "entry": "/assets/index-DIz8uZV8.js",
+  "inlineStyleHashes": [
+    "5ffa8cd03fa8d3c51f20fd6a741e091848efa9f50fa0220cb327e68945e06729",
+    "ab748f2d4c529b8ac58ef0589e8d7d5f807e1073bf3b74a6efecb571b1edb81d"
+  ],
+  "rows": [
+    {
+      "path": "Archive-h7i9-LoL.js",
+      "status": 200,
+      "type": "application/javascript",
+      "bytes": 4681,
+      "matches": true
+    },
+    {
+      "path": "Calendar-CruvZq1j.js",
+      "status": 200,
+      "type": "application/javascript",
+      "bytes": 9595,
+      "matches": true
+    },
+    {
+      "path": "Certificate-px6yuq7A.js",
+      "status": 200,
+      "type": "application/javascript",
+      "bytes": 102812,
+      "matches": true
+    },
+    {
+      "path": "Content-CuRZc0_8.js",
+      "status": 200,
+      "type": "application/javascript",
+      "bytes": 17452,
+      "matches": true
+    },
+    {
+      "path": "Icon-ByXjU2i-.js",
+      "status": 200,
+      "type": "application/javascript",
+      "bytes": 1356,
+      "matches": true
+    },
+    {
+      "path": "Leaderboard-D_TbsMsH.js",
+      "status": 200,
+      "type": "application/javascript",
+      "bytes": 2762,
+      "matches": true
+    },
+    {
+      "path": "Ledger-DHpFbdjk.js",
+      "status": 200,
+      "type": "application/javascript",
+      "bytes": 5207,
+      "matches": true
+    },
+    {
+      "path": "Settings-DxkgfmF0.js",
+      "status": 200,
+      "type": "application/javascript",
+      "bytes": 9589,
+      "matches": true
+    },
+    {
+      "path": "api-B9c313Mn.js",
+      "status": 200,
+      "type": "application/javascript",
+      "bytes": 872,
+      "matches": true
+    },
+    {
+      "path": "copy-1P9msf7a.js",
+      "status": 200,
+      "type": "application/javascript",
+      "bytes": 3618,
+      "matches": true
+    },
+    {
+      "path": "index-DIz8uZV8.js",
+      "status": 200,
+      "type": "application/javascript",
+      "bytes": 291257,
+      "matches": true
+    },
+    {
+      "path": "index-DM_u3vmr.css",
+      "status": 200,
+      "type": "text/css; charset=utf-8",
+      "bytes": 129354,
+      "matches": true
+    },
+    {
+      "path": "jsx-runtime-B4UN2VIk.js",
+      "status": 200,
+      "type": "application/javascript",
+      "bytes": 9096,
+      "matches": true
+    },
+    {
+      "path": "spelling.worker-CrIfIp-F.js",
+      "status": 200,
+      "type": "application/javascript",
+      "bytes": 1958,
+      "matches": true
+    },
+    {
+      "path": "time-C9fgtIlF.js",
+      "status": 200,
+      "type": "application/javascript",
+      "bytes": 2209,
+      "matches": true
+    }
+  ],
+  "observations": [
+    {
+      "at": "2026-11-28T20:45:26.511Z",
+      "status": 200,
+      "actual": "/assets/index-DIz8uZV8.js",
+      "expected": "/assets/index-DIz8uZV8.js",
+      "stylesMatch": true,
+      "htmlMatches": true,
+      "passed": true
+    }
+  ]
+}

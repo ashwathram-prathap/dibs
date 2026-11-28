@@ -1,3 +1,5 @@
+> **R21 shipping update, Nov 28 at 3:48 PM ET:** R21 is now verified live, with +50/6% golden rules effective December 5 and every already-committed day preserved. See [the R21 ship report](../r21-flow/SHIP-REPORT.md). The overnight R20/practice-only account below is retained as historical evidence.
+
 # Saturday overnight report — 28 November 2026
 
 R20 and its follow-up features are verified live. Tags: `r20-done` (initial core), `r20-followup-done` (onboarding/recap/OG follow-up), and `r20-final-done` (final isolated client corrections and evidence). R21 is restored to practice only, with no policy activation and no `r21-flow-done` tag.

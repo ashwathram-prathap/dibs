@@ -194,7 +194,7 @@ try {
   const publicData: any = await publicProofs.json();
   assert.ok(publicData.commitments.length > 0 && publicData.commitments.length <= 8);
   for (const p of publicData.commitments) {
-    assert.deepEqual(Object.keys(p).sort(), ['committedAt', 'commitment', 'date', 'policyDigest']);
+    assert.deepEqual(Object.keys(p).sort(), ['committedAt', 'commitment', 'date', 'policyDigest'].sort());
     assert.equal(before.find((c: any) => c.date === p.date)?.commitment, p.commitment);
   }
   writeFileSync(
