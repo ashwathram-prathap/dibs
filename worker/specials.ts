@@ -86,6 +86,8 @@ export async function ensureSpecials(env: Env, category: any) {
     golden = rows.map((r) => answerId(category, r)).sort();
   }
   const commitment = await sha256(commitmentText(category.id, seed, golden));
+  if (rules && Date.parse(category.drop_at) <= Date.now())
+    throw Error('New rules require a pre-opening commitment');
   await env.DB.batch([
     ...(rules
       ? [

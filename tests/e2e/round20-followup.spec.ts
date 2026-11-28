@@ -28,9 +28,15 @@ test('first-visit rules wait for identity, contain focus, dismiss and never repe
   await expect(d).toContainText('Typos never do.');
   const b = await d.boundingBox();
   expect(b!.height).toBeLessThan(page.viewportSize()!.height);
-  expect(await d.evaluate((e) => e.scrollHeight <= e.clientHeight)).toBe(true);
+  expect(await d.evaluate((e) => e.scrollTop)).toBe(0);
+  const title = await d.locator('h2').boundingBox();
+  expect(title!.y).toBeGreaterThanOrEqual(b!.y);
+  expect(title!.y + title!.height).toBeLessThanOrEqual(b!.y + b!.height);
   await page.keyboard.press('Tab');
   expect(await d.evaluate((e) => e.contains(document.activeElement))).toBe(true);
+  const action = await d.getByRole('button', { name: "Let's play" }).boundingBox();
+  expect(action!.y).toBeGreaterThanOrEqual(b!.y);
+  expect(action!.y + action!.height).toBeLessThanOrEqual(b!.y + b!.height);
   await shot(page, info, 'onboarding');
   if (info.project.name.startsWith('chromium-390-light'))
     expect(

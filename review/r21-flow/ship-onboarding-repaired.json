@@ -1,0 +1,1635 @@
+{
+  "config": {
+    "argv": [
+      "/opt/homebrew/Cellar/node/26.13.1_2/bin/node",
+      "/Users/ashwathram/Projects/dibs/node_modules/.bin/playwright",
+      "test",
+      "-c",
+      "playwright.r21-ship.config.ts",
+      "tests/e2e/round20-followup.spec.ts",
+      "--grep",
+      "first-visit rules",
+      "--project=chromium-320-light-font1.3",
+      "--project=chromium-320-dark-font1.3",
+      "--project=webkit-320-light-font1.3",
+      "--project=webkit-320-dark-font1.3",
+      "--reporter=json"
+    ],
+    "configFile": "/Users/ashwathram/Projects/dibs/playwright.r21-ship.config.ts",
+    "rootDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 4
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "iPhone-SE-light",
+        "name": "iPhone-SE-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "iPhone-15-Pro-light",
+        "name": "iPhone-15-Pro-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "iPhone-15-Pro-Max-light",
+        "name": "iPhone-15-Pro-Max-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "Pixel-7-light",
+        "name": "Pixel-7-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "Galaxy-S9+-light",
+        "name": "Galaxy-S9+-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "iPad-Mini-light",
+        "name": "iPad-Mini-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "iPad-Pro-11-landscape-light",
+        "name": "iPad-Pro-11-landscape-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium-1280-light",
+        "name": "chromium-1280-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium-1440-light",
+        "name": "chromium-1440-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium-2560-light",
+        "name": "chromium-2560-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "webkit-1280-light",
+        "name": "webkit-1280-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "webkit-1440-light",
+        "name": "webkit-1440-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "webkit-2560-light",
+        "name": "webkit-2560-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "firefox-1280-light",
+        "name": "firefox-1280-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "firefox-1440-light",
+        "name": "firefox-1440-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "firefox-2560-light",
+        "name": "firefox-2560-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "320-small-light",
+        "name": "320-small-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "landscape-phone-light",
+        "name": "landscape-phone-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "iPhone-SE-dark",
+        "name": "iPhone-SE-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "iPhone-15-Pro-dark",
+        "name": "iPhone-15-Pro-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "iPhone-15-Pro-Max-dark",
+        "name": "iPhone-15-Pro-Max-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "Pixel-7-dark",
+        "name": "Pixel-7-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "Galaxy-S9+-dark",
+        "name": "Galaxy-S9+-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "iPad-Mini-dark",
+        "name": "iPad-Mini-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "iPad-Pro-11-landscape-dark",
+        "name": "iPad-Pro-11-landscape-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium-1280-dark",
+        "name": "chromium-1280-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium-1440-dark",
+        "name": "chromium-1440-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium-2560-dark",
+        "name": "chromium-2560-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "webkit-1280-dark",
+        "name": "webkit-1280-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "webkit-1440-dark",
+        "name": "webkit-1440-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "webkit-2560-dark",
+        "name": "webkit-2560-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "firefox-1280-dark",
+        "name": "firefox-1280-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "firefox-1440-dark",
+        "name": "firefox-1440-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "firefox-2560-dark",
+        "name": "firefox-2560-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "320-small-dark",
+        "name": "320-small-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "landscape-phone-dark",
+        "name": "landscape-phone-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "Instagram-iPhone-15-Pro",
+        "name": "Instagram-iPhone-15-Pro",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "Instagram-Pixel-7",
+        "name": "Instagram-Pixel-7",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "TikTok-iPhone-15-Pro",
+        "name": "TikTok-iPhone-15-Pro",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "TikTok-Pixel-7",
+        "name": "TikTok-Pixel-7",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "X-iPhone-15-Pro",
+        "name": "X-iPhone-15-Pro",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "X-Pixel-7",
+        "name": "X-Pixel-7",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "chromium-320-light-font1.3",
+        "name": "chromium-320-light-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "chromium-320-dark-font1.3",
+        "name": "chromium-320-dark-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "chromium-390-light-font1.3",
+        "name": "chromium-390-light-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "chromium-390-dark-font1.3",
+        "name": "chromium-390-dark-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "chromium-1440-light-font1.3",
+        "name": "chromium-1440-light-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "chromium-1440-dark-font1.3",
+        "name": "chromium-1440-dark-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "webkit-320-light-font1.3",
+        "name": "webkit-320-light-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "webkit-320-dark-font1.3",
+        "name": "webkit-320-dark-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "webkit-390-light-font1.3",
+        "name": "webkit-390-light-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "webkit-390-dark-font1.3",
+        "name": "webkit-390-dark-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "webkit-1440-light-font1.3",
+        "name": "webkit-1440-light-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "webkit-1440-dark-font1.3",
+        "name": "webkit-1440-dark-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "name": "chromium-320-light-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "snapshotDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:5251",
+          "timezoneId": "America/Toronto",
+          "extraHTTPHeaders": {
+            "x-dibs-test": "1"
+          },
+          "screenshot": "only-on-failure",
+          "browserName": "chromium",
+          "colorScheme": "light",
+          "viewport": {
+            "width": 320,
+            "height": 568
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium-320-light-font1.3"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "name": "chromium-320-dark-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "snapshotDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:5251",
+          "timezoneId": "America/Toronto",
+          "extraHTTPHeaders": {
+            "x-dibs-test": "1"
+          },
+          "screenshot": "only-on-failure",
+          "browserName": "chromium",
+          "colorScheme": "dark",
+          "viewport": {
+            "width": 320,
+            "height": 568
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium-320-dark-font1.3"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "name": "webkit-320-light-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "snapshotDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:5251",
+          "timezoneId": "America/Toronto",
+          "extraHTTPHeaders": {
+            "x-dibs-test": "1"
+          },
+          "screenshot": "only-on-failure",
+          "browserName": "webkit",
+          "colorScheme": "light",
+          "viewport": {
+            "width": 320,
+            "height": 568
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "webkit-320-light-font1.3"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "name": "webkit-320-dark-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "snapshotDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:5251",
+          "timezoneId": "America/Toronto",
+          "extraHTTPHeaders": {
+            "x-dibs-test": "1"
+          },
+          "screenshot": "only-on-failure",
+          "browserName": "webkit",
+          "colorScheme": "dark",
+          "viewport": {
+            "width": 320,
+            "height": 568
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "webkit-320-dark-font1.3"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 4,
+    "webServer": {
+      "command": "npx vite preview --mode security-test --host 127.0.0.1 --port 5251",
+      "url": "http://127.0.0.1:5251",
+      "env": {
+        "DIBS_TEST_OUT_DIR": ".tmp/r21-ship/browser-dist"
+      }
+    }
+  },
+  "suites": [
+    {
+      "title": "round20-followup.spec.ts",
+      "file": "round20-followup.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "first-visit rules wait for identity, contain focus, dismiss and never repeat on reload",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium-320-light-font1.3",
+              "projectName": "chromium-320-light-font1.3",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3100,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:41:03.635Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "chromium-320-dark-font1.3",
+              "projectName": "chromium-320-dark-font1.3",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3100,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:41:03.652Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit-320-light-font1.3",
+              "projectName": "webkit-320-light-font1.3",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 3368,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:41:03.638Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "webkit-320-dark-font1.3",
+              "projectName": "webkit-320-dark-font1.3",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 3368,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:41:03.646Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "cbc70dc6a948f060575a-61dcb898fd0030d050c4",
+          "file": "round20-followup.spec.ts",
+          "line": 21,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-28T20:41:02.353Z",
+    "duration": 5012.665999999999,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

@@ -62,6 +62,7 @@ it('pins count/bonus/pool digest before first commitment, retains exact v1 hash 
     };
     const saved = await ensureSpecials(f.env, c),
       policy = savedPolicy(saved)!;
+    expect(policy.nonce).toMatch(/^[a-f0-9-]{36}$/);
     const ids = JSON.parse(saved.golden_json);
     expect(ids.length).toBe(goldenCount(policy.eligibleCount));
     expect(new Set(ids).size).toBe(ids.length);
@@ -87,6 +88,8 @@ it('pins count/bonus/pool digest before first commitment, retains exact v1 hash 
     expect(legacy.points - current.points).toBe(50);
     expect((await scoreAnswer(f.env, c, ordinal, ids[0])).bonus).toBe(50);
     expect(f.writes()).toBe(before);
+    f.db.prepare('DELETE FROM day_rules WHERE category_id=?').run(c.id);
+    await expect(ensureSpecials(f.env, c)).rejects.toThrow('Committed golden policy is missing');
     // A precommitted day is never redrawn when a new source-policy flag appears.
     f.db
       .prepare('INSERT INTO daily_specials VALUES(?,?,?,?,?)')
@@ -127,4 +130,33 @@ it('keeps seeded selection deterministic, unique and bounded for empty and tiny 
     for (const id of await selectGolden(ids, 'sample-' + i, 1))
       counts.set(id, (counts.get(id) || 0) + 1);
   expect(counts.size).toBeGreaterThan(50); // gross modulo/constant-selection regression, not a statistical proof
+});
+
+it('does not seal a new draw when preparation crosses the opening boundary', async () => {
+  const f = fixture();
+  vi.useFakeTimers({ toFake: ['Date'] });
+  vi.setSystemTime(new Date('2098-01-01T00:00:00Z'));
+  try {
+    const meta = JSON.parse(readFileSync('public/catalog/animals/manifest.json', 'utf8'));
+    const batch = f.env.DB.batch;
+    f.env.DB.batch = async (statements: any[]) => {
+      const result = await batch(statements);
+      vi.setSystemTime(new Date('2098-01-01T00:02:00Z'));
+      return result;
+    };
+    await expect(
+      ensureSpecials(f.env, {
+        id: 'crossed-opening',
+        slug: 'animals',
+        date: '2098-01-01',
+        drop_at: '2098-01-01T00:01:00Z',
+        source_json: JSON.stringify({ staticCatalog: meta, goldenPolicy: 'r21-6pct-v1' }),
+      }),
+    ).rejects.toThrow('pre-opening');
+    expect(f.db.prepare('SELECT COUNT(*) n FROM daily_specials').get()?.n).toBe(0);
+    expect(f.db.prepare('SELECT COUNT(*) n FROM day_rules').get()?.n).toBe(0);
+  } finally {
+    vi.useRealTimers();
+    f.db.close();
+  }
 });

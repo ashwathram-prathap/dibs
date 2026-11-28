@@ -1,0 +1,131 @@
+{
+  "at": "2026-11-28T20:39:02.563Z",
+  "passed": true,
+  "steps": [
+    {
+      "file": "flow.spec.ts",
+      "projects": [
+        "firefox-1440-light",
+        "firefox-2560-light",
+        "firefox-1280-dark",
+        "firefox-1440-dark",
+        "firefox-2560-dark"
+      ],
+      "extra": [],
+      "evidence": "ship-firefox-repair-flow-0.json",
+      "passed": 10,
+      "failed": 0,
+      "flaky": 0
+    },
+    {
+      "file": "flow.spec.ts",
+      "projects": [
+        "firefox-1280-light"
+      ],
+      "extra": [
+        "--grep-invert",
+        "full filing"
+      ],
+      "evidence": "ship-firefox-repair-flow-1.json",
+      "passed": 1,
+      "failed": 0,
+      "flaky": 0
+    },
+    {
+      "file": "round11-edge.spec.ts",
+      "projects": [
+        "firefox-1280-light",
+        "firefox-1440-light",
+        "firefox-2560-light",
+        "firefox-1280-dark",
+        "firefox-1440-dark",
+        "firefox-2560-dark"
+      ],
+      "extra": [],
+      "evidence": "ship-firefox-repair-round11-edge-0.json",
+      "passed": 24,
+      "failed": 0,
+      "flaky": 0
+    },
+    {
+      "file": "round20-followup.spec.ts",
+      "projects": [
+        "firefox-1280-light",
+        "firefox-1440-light",
+        "firefox-2560-light",
+        "firefox-1280-dark",
+        "firefox-1440-dark",
+        "firefox-2560-dark"
+      ],
+      "extra": [],
+      "evidence": "ship-firefox-repair-round20-followup-0.json",
+      "passed": 24,
+      "failed": 0,
+      "flaky": 0
+    },
+    {
+      "file": "round20-share-consent.spec.ts",
+      "projects": [
+        "firefox-1280-light",
+        "firefox-1440-light",
+        "firefox-2560-light",
+        "firefox-1280-dark",
+        "firefox-1440-dark",
+        "firefox-2560-dark"
+      ],
+      "extra": [],
+      "evidence": "ship-firefox-repair-round20-share-consent-0.json",
+      "passed": 6,
+      "failed": 0,
+      "flaky": 0
+    },
+    {
+      "file": "round21-certificate.spec.ts",
+      "projects": [
+        "firefox-1280-light",
+        "firefox-1440-light",
+        "firefox-2560-light",
+        "firefox-1280-dark",
+        "firefox-1440-dark",
+        "firefox-2560-dark"
+      ],
+      "extra": [],
+      "evidence": "ship-firefox-repair-round21-certificate-0.json",
+      "passed": 18,
+      "failed": 0,
+      "flaky": 0
+    },
+    {
+      "file": "round21-late-ack.spec.ts",
+      "projects": [
+        "firefox-1280-light",
+        "firefox-1440-light",
+        "firefox-2560-light",
+        "firefox-1280-dark",
+        "firefox-1440-dark",
+        "firefox-2560-dark"
+      ],
+      "extra": [],
+      "evidence": "ship-firefox-repair-round21-late-ack-0.json",
+      "passed": 6,
+      "failed": 0,
+      "flaky": 0
+    },
+    {
+      "file": "round21.spec.ts",
+      "projects": [
+        "firefox-1280-light",
+        "firefox-1440-light",
+        "firefox-2560-light",
+        "firefox-1280-dark",
+        "firefox-1440-dark",
+        "firefox-2560-dark"
+      ],
+      "extra": [],
+      "evidence": "ship-firefox-repair-round21-0.json",
+      "passed": 54,
+      "failed": 0,
+      "flaky": 0
+    }
+  ]
+}

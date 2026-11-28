@@ -1,3 +1,4 @@
+import { upcomingCommitments } from './commitments';
 import { flowHistory } from './flow-history';
 import { scoringCheck } from './scoring-check';
 import { feedbackArchiveRoute } from './feedback-archive';
@@ -600,6 +601,10 @@ export async function route(req: Request, env: Env): Promise<Response> {
   if (!env.COOKIE_SECRET) return fail(503, 'The registry is not configured.');
   const rejected = originFailure(req, isLocal(req, env.LOCAL_TEST));
   if (rejected) return rejected;
+  if (path === '/commitments' && req.method === 'GET')
+    return json({ commitments: await upcomingCommitments(env) }, 200, {
+      'cache-control': 'public, max-age=60',
+    });
   if (path.startsWith('/admin/')) return admin(req, env, path);
   if (path === '/backup-code' && req.method === 'GET') return backupCode(req, env);
   if (path === '/og' || path.startsWith('/og/')) {
@@ -1025,6 +1030,10 @@ const handler = {
           : fail(503, 'The registry cache is not configured. The clerk is checking the files.');
       const url = new URL(req.url),
         path = url.pathname.replace(/^\/api/, '');
+      if (path === '/commitments' && req.method === 'GET')
+        return json({ commitments: await upcomingCommitments(env) }, 200, {
+          'cache-control': 'public, max-age=60',
+        });
       if (path === '/admin/r21-night') return flowHistory(req, env);
       const stub = env.REGISTRY.get(env.REGISTRY.idFromName('public-registry-v1'));
       if (

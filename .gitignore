@@ -236,3 +236,6 @@ review/r21-flow/lighthouse-final/*.html
 review/round20/lighthouse-practice/*.html
 review/round20/production/**/*.png
 review/round20/practice/**/*.png
+
+# R21 isolated browser installation.
+.playwright-r21/

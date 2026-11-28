@@ -61,7 +61,8 @@ export function About({
           <h3>Are golden tickets fair?</h3>
           <p>
             Yes. They’re picked and locked before the category opens. When it closes, we publish
-            them so anyone can check they never changed.
+            them so anyone can check they never changed.{' '}
+            <a href="/api/commitments">View sealed commitments.</a>
           </p>
           <p>
             A clue appears during launch week and on days using the new golden rules. The rest stay

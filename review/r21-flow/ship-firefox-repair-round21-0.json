@@ -1,0 +1,3359 @@
+{
+  "config": {
+    "argv": [
+      "/opt/homebrew/Cellar/node/26.13.1_2/bin/node",
+      "/Users/ashwathram/Projects/dibs/node_modules/.bin/playwright",
+      "test",
+      "-c",
+      "playwright.r21-ship.config.ts",
+      "tests/e2e/round21.spec.ts",
+      "--project=firefox-1280-light",
+      "--project=firefox-1440-light",
+      "--project=firefox-2560-light",
+      "--project=firefox-1280-dark",
+      "--project=firefox-1440-dark",
+      "--project=firefox-2560-dark",
+      "--reporter=json"
+    ],
+    "configFile": "/Users/ashwathram/Projects/dibs/playwright.r21-ship.config.ts",
+    "rootDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 4
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "iPhone-SE-light",
+        "name": "iPhone-SE-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "iPhone-15-Pro-light",
+        "name": "iPhone-15-Pro-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "iPhone-15-Pro-Max-light",
+        "name": "iPhone-15-Pro-Max-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "Pixel-7-light",
+        "name": "Pixel-7-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "Galaxy-S9+-light",
+        "name": "Galaxy-S9+-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "iPad-Mini-light",
+        "name": "iPad-Mini-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "iPad-Pro-11-landscape-light",
+        "name": "iPad-Pro-11-landscape-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium-1280-light",
+        "name": "chromium-1280-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium-1440-light",
+        "name": "chromium-1440-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium-2560-light",
+        "name": "chromium-2560-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "webkit-1280-light",
+        "name": "webkit-1280-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "webkit-1440-light",
+        "name": "webkit-1440-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "webkit-2560-light",
+        "name": "webkit-2560-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "firefox-1280-light",
+        "name": "firefox-1280-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "firefox-1440-light",
+        "name": "firefox-1440-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "firefox-2560-light",
+        "name": "firefox-2560-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "320-small-light",
+        "name": "320-small-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "landscape-phone-light",
+        "name": "landscape-phone-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "iPhone-SE-dark",
+        "name": "iPhone-SE-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "iPhone-15-Pro-dark",
+        "name": "iPhone-15-Pro-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "iPhone-15-Pro-Max-dark",
+        "name": "iPhone-15-Pro-Max-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "Pixel-7-dark",
+        "name": "Pixel-7-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "Galaxy-S9+-dark",
+        "name": "Galaxy-S9+-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "iPad-Mini-dark",
+        "name": "iPad-Mini-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "iPad-Pro-11-landscape-dark",
+        "name": "iPad-Pro-11-landscape-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium-1280-dark",
+        "name": "chromium-1280-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium-1440-dark",
+        "name": "chromium-1440-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium-2560-dark",
+        "name": "chromium-2560-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "webkit-1280-dark",
+        "name": "webkit-1280-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "webkit-1440-dark",
+        "name": "webkit-1440-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "webkit-2560-dark",
+        "name": "webkit-2560-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "firefox-1280-dark",
+        "name": "firefox-1280-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "firefox-1440-dark",
+        "name": "firefox-1440-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "firefox-2560-dark",
+        "name": "firefox-2560-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "320-small-dark",
+        "name": "320-small-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "landscape-phone-dark",
+        "name": "landscape-phone-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "Instagram-iPhone-15-Pro",
+        "name": "Instagram-iPhone-15-Pro",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "Instagram-Pixel-7",
+        "name": "Instagram-Pixel-7",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "TikTok-iPhone-15-Pro",
+        "name": "TikTok-iPhone-15-Pro",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "TikTok-Pixel-7",
+        "name": "TikTok-Pixel-7",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "X-iPhone-15-Pro",
+        "name": "X-iPhone-15-Pro",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "X-Pixel-7",
+        "name": "X-Pixel-7",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [
+          "round7.spec.ts"
+        ],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "chromium-320-light-font1.3",
+        "name": "chromium-320-light-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "chromium-320-dark-font1.3",
+        "name": "chromium-320-dark-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "chromium-390-light-font1.3",
+        "name": "chromium-390-light-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "chromium-390-dark-font1.3",
+        "name": "chromium-390-dark-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "chromium-1440-light-font1.3",
+        "name": "chromium-1440-light-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "chromium-1440-dark-font1.3",
+        "name": "chromium-1440-dark-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "webkit-320-light-font1.3",
+        "name": "webkit-320-light-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "webkit-320-dark-font1.3",
+        "name": "webkit-320-dark-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "webkit-390-light-font1.3",
+        "name": "webkit-390-light-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "webkit-390-dark-font1.3",
+        "name": "webkit-390-dark-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "webkit-1440-light-font1.3",
+        "name": "webkit-1440-light-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "fontScale": 1.3,
+          "scale": 1.3
+        },
+        "id": "webkit-1440-dark-font1.3",
+        "name": "webkit-1440-dark-font1.3",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "name": "firefox-1280-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "snapshotDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": "round7.spec.ts",
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:5251",
+          "timezoneId": "America/Toronto",
+          "extraHTTPHeaders": {
+            "x-dibs-test": "1"
+          },
+          "screenshot": "only-on-failure",
+          "browserName": "firefox",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          },
+          "colorScheme": "light",
+          "launchOptions": {
+            "env": {
+              "TERM_PROGRAM": "Apple_Terminal",
+              "NODE": "/opt/homebrew/Cellar/node/26.13.1_2/bin/node",
+              "INIT_CWD": "/Users/ashwathram/Projects/dibs",
+              "SHELL": "/bin/zsh",
+              "TERM": "xterm-256color",
+              "PLAYWRIGHT_JSON_OUTPUT_NAME": ".tmp/verify/e2e.json",
+              "HOMEBREW_REPOSITORY": "/opt/homebrew",
+              "TMPDIR": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/tmp",
+              "npm_config_global_prefix": "/opt/homebrew",
+              "CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS": "1",
+              "TERM_PROGRAM_VERSION": "488.9",
+              "FPATH": "/opt/homebrew/share/zsh/site-functions:/opt/homebrew/share/zsh/site-functions:/usr/local/share/zsh/site-functions:/usr/share/zsh/site-functions:/usr/share/zsh/5.9/functions",
+              "NO_COLOR": "1",
+              "TERM_SESSION_ID": "C3E67219-5628-483E-8E26-F1833503662B",
+              "COLOR": "0",
+              "npm_config_noproxy": "",
+              "LC_ALL": "C.UTF-8",
+              "npm_config_local_prefix": "/Users/ashwathram/Projects/dibs",
+              "USER": "ashwathram",
+              "npm_config_globalconfig": "/opt/homebrew/etc/npmrc",
+              "SSH_AUTH_SOCK": "/var/run/com.apple.launchd.9o4PJWnNdk/Listeners",
+              "__CF_USER_TEXT_ENCODING": "0x1F5:0x0:0x52",
+              "npm_execpath": "/opt/homebrew/lib/node_modules/npm/bin/npm-cli.js",
+              "PAGER": "cat",
+              "PATH": "/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/node_modules/.bin:/Users/ashwathram/node_modules/.bin:/Users/node_modules/.bin:/node_modules/.bin:/opt/homebrew/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin:/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/node_modules/.bin:/Users/ashwathram/node_modules/.bin:/Users/node_modules/.bin:/node_modules/.bin:/opt/homebrew/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin:/opt/homebrew/Caskroom/codex/0.170.0/codex-path:/opt/homebrew/bin:/opt/homebrew/sbin:/Library/Frameworks/Python.framework/Versions/3.14/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/Library/Apple/usr/bin:/opt/homebrew/bin:/Users/ashwathram/.codex/tmp/arg0-macos/codex-arg0eYXQht:/opt/homebrew/Caskroom/codex/0.170.0/codex-path:/opt/homebrew/sbin:/Library/Frameworks/Python.framework/Versions/3.14/bin",
+              "_": "/Users/ashwathram/Projects/dibs/node_modules/.bin/playwright",
+              "npm_package_json": "/Users/ashwathram/Projects/dibs/package.json",
+              "CODEX_THREAD_ID": "01a223bf-5465-7563-9193-144788180223",
+              "__CFBundleIdentifier": "com.apple.Terminal",
+              "npm_config_init_module": "/Users/ashwathram/.npm-init.js",
+              "npm_config_userconfig": "/Users/ashwathram/.npmrc",
+              "PWD": "/Users/ashwathram/Projects/dibs",
+              "npm_command": "exec",
+              "EDITOR": "vi",
+              "npm_lifecycle_event": "npx",
+              "LANG": "en_CA.UTF-8",
+              "npm_package_name": "dibs",
+              "PLAYWRIGHT_BROWSERS_PATH": "/Users/ashwathram/Projects/dibs/.playwright-r21",
+              "CODEX_TOOL_CALL_ID": "exec-fee6ea87-9e5b-4335-8a92-22dd973548d2",
+              "XPC_FLAGS": "0x0",
+              "npm_config_npm_version": "11.20.0",
+              "CODEX_CI": "1",
+              "npm_config_node_gyp": "/opt/homebrew/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js",
+              "XPC_SERVICE_NAME": "0",
+              "npm_package_version": "1.0.0",
+              "CODEX_VERSION": "0.170.0",
+              "HOME": "/Users/ashwathram",
+              "SHLVL": "5",
+              "HOMEBREW_PREFIX": "/opt/homebrew",
+              "GH_PAGER": "cat",
+              "LOGNAME": "ashwathram",
+              "npm_config_cache": "/Users/ashwathram/.npm",
+              "npm_lifecycle_script": "'playwright'",
+              "LC_CTYPE": "C.UTF-8",
+              "npm_config_user_agent": "npm/11.20.0 node/v26.13.1 darwin arm64 workspaces/false",
+              "HOMEBREW_CELLAR": "/opt/homebrew/Cellar",
+              "INFOPATH": "/opt/homebrew/share/info:/opt/homebrew/share/info:",
+              "OSLogRateLimit": "64",
+              "CODEX_SESSION_ID": "01a223bf-5465-7563-9193-144788180223",
+              "GIT_PAGER": "cat",
+              "COLORTERM": "truecolor",
+              "npm_config_prefix": "/opt/homebrew",
+              "npm_node_execpath": "/opt/homebrew/Cellar/node/26.13.1_2/bin/node",
+              "CFFIXED_USER_HOME": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/firefox-data"
+            }
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "firefox-1280-light"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "name": "firefox-1440-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "snapshotDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": "round7.spec.ts",
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:5251",
+          "timezoneId": "America/Toronto",
+          "extraHTTPHeaders": {
+            "x-dibs-test": "1"
+          },
+          "screenshot": "only-on-failure",
+          "browserName": "firefox",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "colorScheme": "light",
+          "launchOptions": {
+            "env": {
+              "TERM_PROGRAM": "Apple_Terminal",
+              "NODE": "/opt/homebrew/Cellar/node/26.13.1_2/bin/node",
+              "INIT_CWD": "/Users/ashwathram/Projects/dibs",
+              "SHELL": "/bin/zsh",
+              "TERM": "xterm-256color",
+              "PLAYWRIGHT_JSON_OUTPUT_NAME": ".tmp/verify/e2e.json",
+              "HOMEBREW_REPOSITORY": "/opt/homebrew",
+              "TMPDIR": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/tmp",
+              "npm_config_global_prefix": "/opt/homebrew",
+              "CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS": "1",
+              "TERM_PROGRAM_VERSION": "488.9",
+              "FPATH": "/opt/homebrew/share/zsh/site-functions:/opt/homebrew/share/zsh/site-functions:/usr/local/share/zsh/site-functions:/usr/share/zsh/site-functions:/usr/share/zsh/5.9/functions",
+              "NO_COLOR": "1",
+              "TERM_SESSION_ID": "C3E67219-5628-483E-8E26-F1833503662B",
+              "COLOR": "0",
+              "npm_config_noproxy": "",
+              "LC_ALL": "C.UTF-8",
+              "npm_config_local_prefix": "/Users/ashwathram/Projects/dibs",
+              "USER": "ashwathram",
+              "npm_config_globalconfig": "/opt/homebrew/etc/npmrc",
+              "SSH_AUTH_SOCK": "/var/run/com.apple.launchd.9o4PJWnNdk/Listeners",
+              "__CF_USER_TEXT_ENCODING": "0x1F5:0x0:0x52",
+              "npm_execpath": "/opt/homebrew/lib/node_modules/npm/bin/npm-cli.js",
+              "PAGER": "cat",
+              "PATH": "/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/node_modules/.bin:/Users/ashwathram/node_modules/.bin:/Users/node_modules/.bin:/node_modules/.bin:/opt/homebrew/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin:/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/node_modules/.bin:/Users/ashwathram/node_modules/.bin:/Users/node_modules/.bin:/node_modules/.bin:/opt/homebrew/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin:/opt/homebrew/Caskroom/codex/0.170.0/codex-path:/opt/homebrew/bin:/opt/homebrew/sbin:/Library/Frameworks/Python.framework/Versions/3.14/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/Library/Apple/usr/bin:/opt/homebrew/bin:/Users/ashwathram/.codex/tmp/arg0-macos/codex-arg0eYXQht:/opt/homebrew/Caskroom/codex/0.170.0/codex-path:/opt/homebrew/sbin:/Library/Frameworks/Python.framework/Versions/3.14/bin",
+              "_": "/Users/ashwathram/Projects/dibs/node_modules/.bin/playwright",
+              "npm_package_json": "/Users/ashwathram/Projects/dibs/package.json",
+              "CODEX_THREAD_ID": "01a223bf-5465-7563-9193-144788180223",
+              "__CFBundleIdentifier": "com.apple.Terminal",
+              "npm_config_init_module": "/Users/ashwathram/.npm-init.js",
+              "npm_config_userconfig": "/Users/ashwathram/.npmrc",
+              "PWD": "/Users/ashwathram/Projects/dibs",
+              "npm_command": "exec",
+              "EDITOR": "vi",
+              "npm_lifecycle_event": "npx",
+              "LANG": "en_CA.UTF-8",
+              "npm_package_name": "dibs",
+              "PLAYWRIGHT_BROWSERS_PATH": "/Users/ashwathram/Projects/dibs/.playwright-r21",
+              "CODEX_TOOL_CALL_ID": "exec-fee6ea87-9e5b-4335-8a92-22dd973548d2",
+              "XPC_FLAGS": "0x0",
+              "npm_config_npm_version": "11.20.0",
+              "CODEX_CI": "1",
+              "npm_config_node_gyp": "/opt/homebrew/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js",
+              "XPC_SERVICE_NAME": "0",
+              "npm_package_version": "1.0.0",
+              "CODEX_VERSION": "0.170.0",
+              "HOME": "/Users/ashwathram",
+              "SHLVL": "5",
+              "HOMEBREW_PREFIX": "/opt/homebrew",
+              "GH_PAGER": "cat",
+              "LOGNAME": "ashwathram",
+              "npm_config_cache": "/Users/ashwathram/.npm",
+              "npm_lifecycle_script": "'playwright'",
+              "LC_CTYPE": "C.UTF-8",
+              "npm_config_user_agent": "npm/11.20.0 node/v26.13.1 darwin arm64 workspaces/false",
+              "HOMEBREW_CELLAR": "/opt/homebrew/Cellar",
+              "INFOPATH": "/opt/homebrew/share/info:/opt/homebrew/share/info:",
+              "OSLogRateLimit": "64",
+              "CODEX_SESSION_ID": "01a223bf-5465-7563-9193-144788180223",
+              "GIT_PAGER": "cat",
+              "COLORTERM": "truecolor",
+              "npm_config_prefix": "/opt/homebrew",
+              "npm_node_execpath": "/opt/homebrew/Cellar/node/26.13.1_2/bin/node",
+              "CFFIXED_USER_HOME": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/firefox-data"
+            }
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "firefox-1440-light"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "name": "firefox-2560-light",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "snapshotDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": "round7.spec.ts",
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:5251",
+          "timezoneId": "America/Toronto",
+          "extraHTTPHeaders": {
+            "x-dibs-test": "1"
+          },
+          "screenshot": "only-on-failure",
+          "browserName": "firefox",
+          "viewport": {
+            "width": 2560,
+            "height": 900
+          },
+          "colorScheme": "light",
+          "launchOptions": {
+            "env": {
+              "TERM_PROGRAM": "Apple_Terminal",
+              "NODE": "/opt/homebrew/Cellar/node/26.13.1_2/bin/node",
+              "INIT_CWD": "/Users/ashwathram/Projects/dibs",
+              "SHELL": "/bin/zsh",
+              "TERM": "xterm-256color",
+              "PLAYWRIGHT_JSON_OUTPUT_NAME": ".tmp/verify/e2e.json",
+              "HOMEBREW_REPOSITORY": "/opt/homebrew",
+              "TMPDIR": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/tmp",
+              "npm_config_global_prefix": "/opt/homebrew",
+              "CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS": "1",
+              "TERM_PROGRAM_VERSION": "488.9",
+              "FPATH": "/opt/homebrew/share/zsh/site-functions:/opt/homebrew/share/zsh/site-functions:/usr/local/share/zsh/site-functions:/usr/share/zsh/site-functions:/usr/share/zsh/5.9/functions",
+              "NO_COLOR": "1",
+              "TERM_SESSION_ID": "C3E67219-5628-483E-8E26-F1833503662B",
+              "COLOR": "0",
+              "npm_config_noproxy": "",
+              "LC_ALL": "C.UTF-8",
+              "npm_config_local_prefix": "/Users/ashwathram/Projects/dibs",
+              "USER": "ashwathram",
+              "npm_config_globalconfig": "/opt/homebrew/etc/npmrc",
+              "SSH_AUTH_SOCK": "/var/run/com.apple.launchd.9o4PJWnNdk/Listeners",
+              "__CF_USER_TEXT_ENCODING": "0x1F5:0x0:0x52",
+              "npm_execpath": "/opt/homebrew/lib/node_modules/npm/bin/npm-cli.js",
+              "PAGER": "cat",
+              "PATH": "/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/node_modules/.bin:/Users/ashwathram/node_modules/.bin:/Users/node_modules/.bin:/node_modules/.bin:/opt/homebrew/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin:/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/node_modules/.bin:/Users/ashwathram/node_modules/.bin:/Users/node_modules/.bin:/node_modules/.bin:/opt/homebrew/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin:/opt/homebrew/Caskroom/codex/0.170.0/codex-path:/opt/homebrew/bin:/opt/homebrew/sbin:/Library/Frameworks/Python.framework/Versions/3.14/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/Library/Apple/usr/bin:/opt/homebrew/bin:/Users/ashwathram/.codex/tmp/arg0-macos/codex-arg0eYXQht:/opt/homebrew/Caskroom/codex/0.170.0/codex-path:/opt/homebrew/sbin:/Library/Frameworks/Python.framework/Versions/3.14/bin",
+              "_": "/Users/ashwathram/Projects/dibs/node_modules/.bin/playwright",
+              "npm_package_json": "/Users/ashwathram/Projects/dibs/package.json",
+              "CODEX_THREAD_ID": "01a223bf-5465-7563-9193-144788180223",
+              "__CFBundleIdentifier": "com.apple.Terminal",
+              "npm_config_init_module": "/Users/ashwathram/.npm-init.js",
+              "npm_config_userconfig": "/Users/ashwathram/.npmrc",
+              "PWD": "/Users/ashwathram/Projects/dibs",
+              "npm_command": "exec",
+              "EDITOR": "vi",
+              "npm_lifecycle_event": "npx",
+              "LANG": "en_CA.UTF-8",
+              "npm_package_name": "dibs",
+              "PLAYWRIGHT_BROWSERS_PATH": "/Users/ashwathram/Projects/dibs/.playwright-r21",
+              "CODEX_TOOL_CALL_ID": "exec-fee6ea87-9e5b-4335-8a92-22dd973548d2",
+              "XPC_FLAGS": "0x0",
+              "npm_config_npm_version": "11.20.0",
+              "CODEX_CI": "1",
+              "npm_config_node_gyp": "/opt/homebrew/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js",
+              "XPC_SERVICE_NAME": "0",
+              "npm_package_version": "1.0.0",
+              "CODEX_VERSION": "0.170.0",
+              "HOME": "/Users/ashwathram",
+              "SHLVL": "5",
+              "HOMEBREW_PREFIX": "/opt/homebrew",
+              "GH_PAGER": "cat",
+              "LOGNAME": "ashwathram",
+              "npm_config_cache": "/Users/ashwathram/.npm",
+              "npm_lifecycle_script": "'playwright'",
+              "LC_CTYPE": "C.UTF-8",
+              "npm_config_user_agent": "npm/11.20.0 node/v26.13.1 darwin arm64 workspaces/false",
+              "HOMEBREW_CELLAR": "/opt/homebrew/Cellar",
+              "INFOPATH": "/opt/homebrew/share/info:/opt/homebrew/share/info:",
+              "OSLogRateLimit": "64",
+              "CODEX_SESSION_ID": "01a223bf-5465-7563-9193-144788180223",
+              "GIT_PAGER": "cat",
+              "COLORTERM": "truecolor",
+              "npm_config_prefix": "/opt/homebrew",
+              "npm_node_execpath": "/opt/homebrew/Cellar/node/26.13.1_2/bin/node",
+              "CFFIXED_USER_HOME": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/firefox-data"
+            }
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "firefox-2560-light"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "name": "firefox-1280-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "snapshotDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": "round7.spec.ts",
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:5251",
+          "timezoneId": "America/Toronto",
+          "extraHTTPHeaders": {
+            "x-dibs-test": "1"
+          },
+          "screenshot": "only-on-failure",
+          "browserName": "firefox",
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          },
+          "colorScheme": "dark",
+          "launchOptions": {
+            "env": {
+              "TERM_PROGRAM": "Apple_Terminal",
+              "NODE": "/opt/homebrew/Cellar/node/26.13.1_2/bin/node",
+              "INIT_CWD": "/Users/ashwathram/Projects/dibs",
+              "SHELL": "/bin/zsh",
+              "TERM": "xterm-256color",
+              "PLAYWRIGHT_JSON_OUTPUT_NAME": ".tmp/verify/e2e.json",
+              "HOMEBREW_REPOSITORY": "/opt/homebrew",
+              "TMPDIR": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/tmp",
+              "npm_config_global_prefix": "/opt/homebrew",
+              "CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS": "1",
+              "TERM_PROGRAM_VERSION": "488.9",
+              "FPATH": "/opt/homebrew/share/zsh/site-functions:/opt/homebrew/share/zsh/site-functions:/usr/local/share/zsh/site-functions:/usr/share/zsh/site-functions:/usr/share/zsh/5.9/functions",
+              "NO_COLOR": "1",
+              "TERM_SESSION_ID": "C3E67219-5628-483E-8E26-F1833503662B",
+              "COLOR": "0",
+              "npm_config_noproxy": "",
+              "LC_ALL": "C.UTF-8",
+              "npm_config_local_prefix": "/Users/ashwathram/Projects/dibs",
+              "USER": "ashwathram",
+              "npm_config_globalconfig": "/opt/homebrew/etc/npmrc",
+              "SSH_AUTH_SOCK": "/var/run/com.apple.launchd.9o4PJWnNdk/Listeners",
+              "__CF_USER_TEXT_ENCODING": "0x1F5:0x0:0x52",
+              "npm_execpath": "/opt/homebrew/lib/node_modules/npm/bin/npm-cli.js",
+              "PAGER": "cat",
+              "PATH": "/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/node_modules/.bin:/Users/ashwathram/node_modules/.bin:/Users/node_modules/.bin:/node_modules/.bin:/opt/homebrew/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin:/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/node_modules/.bin:/Users/ashwathram/node_modules/.bin:/Users/node_modules/.bin:/node_modules/.bin:/opt/homebrew/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin:/opt/homebrew/Caskroom/codex/0.170.0/codex-path:/opt/homebrew/bin:/opt/homebrew/sbin:/Library/Frameworks/Python.framework/Versions/3.14/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/Library/Apple/usr/bin:/opt/homebrew/bin:/Users/ashwathram/.codex/tmp/arg0-macos/codex-arg0eYXQht:/opt/homebrew/Caskroom/codex/0.170.0/codex-path:/opt/homebrew/sbin:/Library/Frameworks/Python.framework/Versions/3.14/bin",
+              "_": "/Users/ashwathram/Projects/dibs/node_modules/.bin/playwright",
+              "npm_package_json": "/Users/ashwathram/Projects/dibs/package.json",
+              "CODEX_THREAD_ID": "01a223bf-5465-7563-9193-144788180223",
+              "__CFBundleIdentifier": "com.apple.Terminal",
+              "npm_config_init_module": "/Users/ashwathram/.npm-init.js",
+              "npm_config_userconfig": "/Users/ashwathram/.npmrc",
+              "PWD": "/Users/ashwathram/Projects/dibs",
+              "npm_command": "exec",
+              "EDITOR": "vi",
+              "npm_lifecycle_event": "npx",
+              "LANG": "en_CA.UTF-8",
+              "npm_package_name": "dibs",
+              "PLAYWRIGHT_BROWSERS_PATH": "/Users/ashwathram/Projects/dibs/.playwright-r21",
+              "CODEX_TOOL_CALL_ID": "exec-fee6ea87-9e5b-4335-8a92-22dd973548d2",
+              "XPC_FLAGS": "0x0",
+              "npm_config_npm_version": "11.20.0",
+              "CODEX_CI": "1",
+              "npm_config_node_gyp": "/opt/homebrew/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js",
+              "XPC_SERVICE_NAME": "0",
+              "npm_package_version": "1.0.0",
+              "CODEX_VERSION": "0.170.0",
+              "HOME": "/Users/ashwathram",
+              "SHLVL": "5",
+              "HOMEBREW_PREFIX": "/opt/homebrew",
+              "GH_PAGER": "cat",
+              "LOGNAME": "ashwathram",
+              "npm_config_cache": "/Users/ashwathram/.npm",
+              "npm_lifecycle_script": "'playwright'",
+              "LC_CTYPE": "C.UTF-8",
+              "npm_config_user_agent": "npm/11.20.0 node/v26.13.1 darwin arm64 workspaces/false",
+              "HOMEBREW_CELLAR": "/opt/homebrew/Cellar",
+              "INFOPATH": "/opt/homebrew/share/info:/opt/homebrew/share/info:",
+              "OSLogRateLimit": "64",
+              "CODEX_SESSION_ID": "01a223bf-5465-7563-9193-144788180223",
+              "GIT_PAGER": "cat",
+              "COLORTERM": "truecolor",
+              "npm_config_prefix": "/opt/homebrew",
+              "npm_node_execpath": "/opt/homebrew/Cellar/node/26.13.1_2/bin/node",
+              "CFFIXED_USER_HOME": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/firefox-data"
+            }
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "firefox-1280-dark"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "name": "firefox-1440-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "snapshotDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": "round7.spec.ts",
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:5251",
+          "timezoneId": "America/Toronto",
+          "extraHTTPHeaders": {
+            "x-dibs-test": "1"
+          },
+          "screenshot": "only-on-failure",
+          "browserName": "firefox",
+          "viewport": {
+            "width": 1440,
+            "height": 900
+          },
+          "colorScheme": "dark",
+          "launchOptions": {
+            "env": {
+              "TERM_PROGRAM": "Apple_Terminal",
+              "NODE": "/opt/homebrew/Cellar/node/26.13.1_2/bin/node",
+              "INIT_CWD": "/Users/ashwathram/Projects/dibs",
+              "SHELL": "/bin/zsh",
+              "TERM": "xterm-256color",
+              "PLAYWRIGHT_JSON_OUTPUT_NAME": ".tmp/verify/e2e.json",
+              "HOMEBREW_REPOSITORY": "/opt/homebrew",
+              "TMPDIR": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/tmp",
+              "npm_config_global_prefix": "/opt/homebrew",
+              "CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS": "1",
+              "TERM_PROGRAM_VERSION": "488.9",
+              "FPATH": "/opt/homebrew/share/zsh/site-functions:/opt/homebrew/share/zsh/site-functions:/usr/local/share/zsh/site-functions:/usr/share/zsh/site-functions:/usr/share/zsh/5.9/functions",
+              "NO_COLOR": "1",
+              "TERM_SESSION_ID": "C3E67219-5628-483E-8E26-F1833503662B",
+              "COLOR": "0",
+              "npm_config_noproxy": "",
+              "LC_ALL": "C.UTF-8",
+              "npm_config_local_prefix": "/Users/ashwathram/Projects/dibs",
+              "USER": "ashwathram",
+              "npm_config_globalconfig": "/opt/homebrew/etc/npmrc",
+              "SSH_AUTH_SOCK": "/var/run/com.apple.launchd.9o4PJWnNdk/Listeners",
+              "__CF_USER_TEXT_ENCODING": "0x1F5:0x0:0x52",
+              "npm_execpath": "/opt/homebrew/lib/node_modules/npm/bin/npm-cli.js",
+              "PAGER": "cat",
+              "PATH": "/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/node_modules/.bin:/Users/ashwathram/node_modules/.bin:/Users/node_modules/.bin:/node_modules/.bin:/opt/homebrew/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin:/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/node_modules/.bin:/Users/ashwathram/node_modules/.bin:/Users/node_modules/.bin:/node_modules/.bin:/opt/homebrew/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin:/opt/homebrew/Caskroom/codex/0.170.0/codex-path:/opt/homebrew/bin:/opt/homebrew/sbin:/Library/Frameworks/Python.framework/Versions/3.14/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/Library/Apple/usr/bin:/opt/homebrew/bin:/Users/ashwathram/.codex/tmp/arg0-macos/codex-arg0eYXQht:/opt/homebrew/Caskroom/codex/0.170.0/codex-path:/opt/homebrew/sbin:/Library/Frameworks/Python.framework/Versions/3.14/bin",
+              "_": "/Users/ashwathram/Projects/dibs/node_modules/.bin/playwright",
+              "npm_package_json": "/Users/ashwathram/Projects/dibs/package.json",
+              "CODEX_THREAD_ID": "01a223bf-5465-7563-9193-144788180223",
+              "__CFBundleIdentifier": "com.apple.Terminal",
+              "npm_config_init_module": "/Users/ashwathram/.npm-init.js",
+              "npm_config_userconfig": "/Users/ashwathram/.npmrc",
+              "PWD": "/Users/ashwathram/Projects/dibs",
+              "npm_command": "exec",
+              "EDITOR": "vi",
+              "npm_lifecycle_event": "npx",
+              "LANG": "en_CA.UTF-8",
+              "npm_package_name": "dibs",
+              "PLAYWRIGHT_BROWSERS_PATH": "/Users/ashwathram/Projects/dibs/.playwright-r21",
+              "CODEX_TOOL_CALL_ID": "exec-fee6ea87-9e5b-4335-8a92-22dd973548d2",
+              "XPC_FLAGS": "0x0",
+              "npm_config_npm_version": "11.20.0",
+              "CODEX_CI": "1",
+              "npm_config_node_gyp": "/opt/homebrew/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js",
+              "XPC_SERVICE_NAME": "0",
+              "npm_package_version": "1.0.0",
+              "CODEX_VERSION": "0.170.0",
+              "HOME": "/Users/ashwathram",
+              "SHLVL": "5",
+              "HOMEBREW_PREFIX": "/opt/homebrew",
+              "GH_PAGER": "cat",
+              "LOGNAME": "ashwathram",
+              "npm_config_cache": "/Users/ashwathram/.npm",
+              "npm_lifecycle_script": "'playwright'",
+              "LC_CTYPE": "C.UTF-8",
+              "npm_config_user_agent": "npm/11.20.0 node/v26.13.1 darwin arm64 workspaces/false",
+              "HOMEBREW_CELLAR": "/opt/homebrew/Cellar",
+              "INFOPATH": "/opt/homebrew/share/info:/opt/homebrew/share/info:",
+              "OSLogRateLimit": "64",
+              "CODEX_SESSION_ID": "01a223bf-5465-7563-9193-144788180223",
+              "GIT_PAGER": "cat",
+              "COLORTERM": "truecolor",
+              "npm_config_prefix": "/opt/homebrew",
+              "npm_node_execpath": "/opt/homebrew/Cellar/node/26.13.1_2/bin/node",
+              "CFFIXED_USER_HOME": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/firefox-data"
+            }
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "firefox-1440-dark"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/artifacts",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "name": "firefox-2560-dark",
+        "testDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "snapshotDir": "/Users/ashwathram/Projects/dibs/tests/e2e",
+        "testIgnore": "round7.spec.ts",
+        "testMatch": [
+          "round21.spec.ts",
+          "round21-certificate.spec.ts",
+          "round21-late-ack.spec.ts",
+          "round20-followup.spec.ts",
+          "round20-share-consent.spec.ts",
+          "flow.spec.ts",
+          "round11-edge.spec.ts"
+        ],
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:5251",
+          "timezoneId": "America/Toronto",
+          "extraHTTPHeaders": {
+            "x-dibs-test": "1"
+          },
+          "screenshot": "only-on-failure",
+          "browserName": "firefox",
+          "viewport": {
+            "width": 2560,
+            "height": 900
+          },
+          "colorScheme": "dark",
+          "launchOptions": {
+            "env": {
+              "TERM_PROGRAM": "Apple_Terminal",
+              "NODE": "/opt/homebrew/Cellar/node/26.13.1_2/bin/node",
+              "INIT_CWD": "/Users/ashwathram/Projects/dibs",
+              "SHELL": "/bin/zsh",
+              "TERM": "xterm-256color",
+              "PLAYWRIGHT_JSON_OUTPUT_NAME": ".tmp/verify/e2e.json",
+              "HOMEBREW_REPOSITORY": "/opt/homebrew",
+              "TMPDIR": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/tmp",
+              "npm_config_global_prefix": "/opt/homebrew",
+              "CODEX_APPLY_PATCH_PRESERVE_LINE_ENDINGS": "1",
+              "TERM_PROGRAM_VERSION": "488.9",
+              "FPATH": "/opt/homebrew/share/zsh/site-functions:/opt/homebrew/share/zsh/site-functions:/usr/local/share/zsh/site-functions:/usr/share/zsh/site-functions:/usr/share/zsh/5.9/functions",
+              "NO_COLOR": "1",
+              "TERM_SESSION_ID": "C3E67219-5628-483E-8E26-F1833503662B",
+              "COLOR": "0",
+              "npm_config_noproxy": "",
+              "LC_ALL": "C.UTF-8",
+              "npm_config_local_prefix": "/Users/ashwathram/Projects/dibs",
+              "USER": "ashwathram",
+              "npm_config_globalconfig": "/opt/homebrew/etc/npmrc",
+              "SSH_AUTH_SOCK": "/var/run/com.apple.launchd.9o4PJWnNdk/Listeners",
+              "__CF_USER_TEXT_ENCODING": "0x1F5:0x0:0x52",
+              "npm_execpath": "/opt/homebrew/lib/node_modules/npm/bin/npm-cli.js",
+              "PAGER": "cat",
+              "PATH": "/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/node_modules/.bin:/Users/ashwathram/node_modules/.bin:/Users/node_modules/.bin:/node_modules/.bin:/opt/homebrew/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin:/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/dibs/node_modules/.bin:/Users/ashwathram/Projects/node_modules/.bin:/Users/ashwathram/node_modules/.bin:/Users/node_modules/.bin:/node_modules/.bin:/opt/homebrew/lib/node_modules/npm/node_modules/@npmcli/run-script/lib/node-gyp-bin:/opt/homebrew/Caskroom/codex/0.170.0/codex-path:/opt/homebrew/bin:/opt/homebrew/sbin:/Library/Frameworks/Python.framework/Versions/3.14/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/Library/Apple/usr/bin:/opt/homebrew/bin:/Users/ashwathram/.codex/tmp/arg0-macos/codex-arg0eYXQht:/opt/homebrew/Caskroom/codex/0.170.0/codex-path:/opt/homebrew/sbin:/Library/Frameworks/Python.framework/Versions/3.14/bin",
+              "_": "/Users/ashwathram/Projects/dibs/node_modules/.bin/playwright",
+              "npm_package_json": "/Users/ashwathram/Projects/dibs/package.json",
+              "CODEX_THREAD_ID": "01a223bf-5465-7563-9193-144788180223",
+              "__CFBundleIdentifier": "com.apple.Terminal",
+              "npm_config_init_module": "/Users/ashwathram/.npm-init.js",
+              "npm_config_userconfig": "/Users/ashwathram/.npmrc",
+              "PWD": "/Users/ashwathram/Projects/dibs",
+              "npm_command": "exec",
+              "EDITOR": "vi",
+              "npm_lifecycle_event": "npx",
+              "LANG": "en_CA.UTF-8",
+              "npm_package_name": "dibs",
+              "PLAYWRIGHT_BROWSERS_PATH": "/Users/ashwathram/Projects/dibs/.playwright-r21",
+              "CODEX_TOOL_CALL_ID": "exec-fee6ea87-9e5b-4335-8a92-22dd973548d2",
+              "XPC_FLAGS": "0x0",
+              "npm_config_npm_version": "11.20.0",
+              "CODEX_CI": "1",
+              "npm_config_node_gyp": "/opt/homebrew/lib/node_modules/npm/node_modules/node-gyp/bin/node-gyp.js",
+              "XPC_SERVICE_NAME": "0",
+              "npm_package_version": "1.0.0",
+              "CODEX_VERSION": "0.170.0",
+              "HOME": "/Users/ashwathram",
+              "SHLVL": "5",
+              "HOMEBREW_PREFIX": "/opt/homebrew",
+              "GH_PAGER": "cat",
+              "LOGNAME": "ashwathram",
+              "npm_config_cache": "/Users/ashwathram/.npm",
+              "npm_lifecycle_script": "'playwright'",
+              "LC_CTYPE": "C.UTF-8",
+              "npm_config_user_agent": "npm/11.20.0 node/v26.13.1 darwin arm64 workspaces/false",
+              "HOMEBREW_CELLAR": "/opt/homebrew/Cellar",
+              "INFOPATH": "/opt/homebrew/share/info:/opt/homebrew/share/info:",
+              "OSLogRateLimit": "64",
+              "CODEX_SESSION_ID": "01a223bf-5465-7563-9193-144788180223",
+              "GIT_PAGER": "cat",
+              "COLORTERM": "truecolor",
+              "npm_config_prefix": "/opt/homebrew",
+              "npm_node_execpath": "/opt/homebrew/Cellar/node/26.13.1_2/bin/node",
+              "CFFIXED_USER_HOME": "/Users/ashwathram/Projects/dibs/.tmp/r21-ship/firefox-data"
+            }
+          }
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "firefox-2560-dark"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.1",
+    "workers": 4,
+    "webServer": {
+      "command": "npx vite preview --mode security-test --host 127.0.0.1 --port 5251",
+      "url": "http://127.0.0.1:5251",
+      "env": {
+        "DIBS_TEST_OUT_DIR": ".tmp/r21-ship/browser-dist"
+      }
+    }
+  },
+  "suites": [
+    {
+      "title": "round21.spec.ts",
+      "file": "round21.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "paced reveal skips on first typing, retains input, final values and title",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1280-light",
+              "projectName": "firefox-1280-light",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3072,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:01.962Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1440-light",
+              "projectName": "firefox-1440-light",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 3479,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:09.834Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-2560-light",
+              "projectName": "firefox-2560-light",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 3459,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:18.539Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1280-dark",
+              "projectName": "firefox-1280-dark",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 3928,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:28.944Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1440-dark",
+              "projectName": "firefox-1440-dark",
+              "results": [
+                {
+                  "workerIndex": 16,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3467,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:38.085Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-2560-dark",
+              "projectName": "firefox-2560-dark",
+              "results": [
+                {
+                  "workerIndex": 20,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 3521,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:48.504Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9cf180ade85b564fec9b-d02374b7b95a053f760c",
+          "file": "round21.spec.ts",
+          "line": 24,
+          "column": 1
+        },
+        {
+          "title": "reduced motion golden off-register remains distinct and uses stored +50",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1280-light",
+              "projectName": "firefox-1280-light",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1633,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:01.963Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1440-light",
+              "projectName": "firefox-1440-light",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1499,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:09.947Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-2560-light",
+              "projectName": "firefox-2560-light",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 1957,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:19.705Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1280-dark",
+              "projectName": "firefox-1280-dark",
+              "results": [
+                {
+                  "workerIndex": 13,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1935,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:29.260Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1440-dark",
+              "projectName": "firefox-1440-dark",
+              "results": [
+                {
+                  "workerIndex": 17,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1444,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:38.571Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-2560-dark",
+              "projectName": "firefox-2560-dark",
+              "results": [
+                {
+                  "workerIndex": 21,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 1520,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:48.524Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9cf180ade85b564fec9b-a735753bb9638081be13",
+          "file": "round21.spec.ts",
+          "line": 55,
+          "column": 1
+        },
+        {
+          "title": "unknown readings have no off-register reward and pointer skip is accessible",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1280-light",
+              "projectName": "firefox-1280-light",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 1483,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:01.962Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1440-light",
+              "projectName": "firefox-1440-light",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1529,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:11.981Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-2560-light",
+              "projectName": "firefox-2560-light",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 1499,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:21.994Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1280-dark",
+              "projectName": "firefox-1280-dark",
+              "results": [
+                {
+                  "workerIndex": 13,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1494,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:31.563Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1440-dark",
+              "projectName": "firefox-1440-dark",
+              "results": [
+                {
+                  "workerIndex": 17,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 1486,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:40.396Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-2560-dark",
+              "projectName": "firefox-2560-dark",
+              "results": [
+                {
+                  "workerIndex": 21,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 1529,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:50.672Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9cf180ade85b564fec9b-92666258e6b28b9e6249",
+          "file": "round21.spec.ts",
+          "line": 68,
+          "column": 1
+        },
+        {
+          "title": "slow response, rejected guess, paste and IME do not predict success or lose input",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1280-light",
+              "projectName": "firefox-1280-light",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 5372,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:01.963Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1440-light",
+              "projectName": "firefox-1440-light",
+              "results": [
+                {
+                  "workerIndex": 6,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 5200,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:13.732Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-2560-light",
+              "projectName": "firefox-2560-light",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 5200,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:22.328Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1280-dark",
+              "projectName": "firefox-1280-dark",
+              "results": [
+                {
+                  "workerIndex": 14,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 5314,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:32.515Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1440-dark",
+              "projectName": "firefox-1440-dark",
+              "results": [
+                {
+                  "workerIndex": 17,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 5198,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:41.895Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-2560-dark",
+              "projectName": "firefox-2560-dark",
+              "results": [
+                {
+                  "workerIndex": 22,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5330,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:51.395Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9cf180ade85b564fec9b-f500a4a92b0f881117e7",
+          "file": "round21.spec.ts",
+          "line": 81,
+          "column": 1
+        },
+        {
+          "title": "media change and keyboard skip finish once; result stays usable at keyboard viewport",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1280-light",
+              "projectName": "firefox-1280-light",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 1527,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:03.831Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1440-light",
+              "projectName": "firefox-1440-light",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2048,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:13.759Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-2560-light",
+              "projectName": "firefox-2560-light",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 2053,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:22.834Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1280-dark",
+              "projectName": "firefox-1280-dark",
+              "results": [
+                {
+                  "workerIndex": 15,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 2015,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:33.246Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1440-dark",
+              "projectName": "firefox-1440-dark",
+              "results": [
+                {
+                  "workerIndex": 16,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1559,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:41.900Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-2560-dark",
+              "projectName": "firefox-2560-dark",
+              "results": [
+                {
+                  "workerIndex": 23,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 2060,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:52.246Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9cf180ade85b564fec9b-162fe490e308a987e943",
+          "file": "round21.spec.ts",
+          "line": 102,
+          "column": 1
+        },
+        {
+          "title": "lost acknowledgement reuses the claim, live updates do not replay it, remote completion wins",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1280-light",
+              "projectName": "firefox-1280-light",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4603,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:04.968Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1440-light",
+              "projectName": "firefox-1440-light",
+              "results": [
+                {
+                  "workerIndex": 5,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4631,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:13.516Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-2560-light",
+              "projectName": "firefox-2560-light",
+              "results": [
+                {
+                  "workerIndex": 9,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 5081,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:23.497Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1280-dark",
+              "projectName": "firefox-1280-dark",
+              "results": [
+                {
+                  "workerIndex": 13,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4645,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:33.062Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1440-dark",
+              "projectName": "firefox-1440-dark",
+              "results": [
+                {
+                  "workerIndex": 18,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 5070,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:42.730Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-2560-dark",
+              "projectName": "firefox-2560-dark",
+              "results": [
+                {
+                  "workerIndex": 21,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 5179,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:52.206Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9cf180ade85b564fec9b-67f62ef7b99395f50036",
+          "file": "round21.spec.ts",
+          "line": 131,
+          "column": 1
+        },
+        {
+          "title": "an acknowledgement received while hidden never queues a reward on resume",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1280-light",
+              "projectName": "firefox-1280-light",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 4090,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:05.364Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1440-light",
+              "projectName": "firefox-1440-light",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 4166,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:13.651Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-2560-light",
+              "projectName": "firefox-2560-light",
+              "results": [
+                {
+                  "workerIndex": 11,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 4125,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:24.404Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1280-dark",
+              "projectName": "firefox-1280-dark",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 4144,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:33.228Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1440-dark",
+              "projectName": "firefox-1440-dark",
+              "results": [
+                {
+                  "workerIndex": 19,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 4102,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:43.630Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-2560-dark",
+              "projectName": "firefox-2560-dark",
+              "results": [
+                {
+                  "workerIndex": 20,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 4141,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:52.363Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9cf180ade85b564fec9b-a1c8f0b4d81da8b280ab",
+          "file": "round21.spec.ts",
+          "line": 159,
+          "column": 1
+        },
+        {
+          "title": "newer results, day rollover and navigation cancel old visual phases",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1280-light",
+              "projectName": "firefox-1280-light",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7613,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:05.703Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1440-light",
+              "projectName": "firefox-1440-light",
+              "results": [
+                {
+                  "workerIndex": 7,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7596,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:16.454Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-2560-light",
+              "projectName": "firefox-2560-light",
+              "results": [
+                {
+                  "workerIndex": 10,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 7563,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:25.217Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1280-dark",
+              "projectName": "firefox-1280-dark",
+              "results": [
+                {
+                  "workerIndex": 15,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 7523,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:35.672Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1440-dark",
+              "projectName": "firefox-1440-dark",
+              "results": [
+                {
+                  "workerIndex": 16,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7559,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:43.469Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-2560-dark",
+              "projectName": "firefox-2560-dark",
+              "results": [
+                {
+                  "workerIndex": 23,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 7651,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:54.724Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9cf180ade85b564fec9b-5051432e3c8439abe931",
+          "file": "round21.spec.ts",
+          "line": 185,
+          "column": 1
+        },
+        {
+          "title": "a fifth strike completes without a title or stale accepted payoff",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1280-light",
+              "projectName": "firefox-1280-light",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 4905,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:08.368Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1440-light",
+              "projectName": "firefox-1440-light",
+              "results": [
+                {
+                  "workerIndex": 4,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 4617,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:17.824Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-2560-light",
+              "projectName": "firefox-2560-light",
+              "results": [
+                {
+                  "workerIndex": 8,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4611,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:27.537Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1280-dark",
+              "projectName": "firefox-1280-dark",
+              "results": [
+                {
+                  "workerIndex": 12,
+                  "parallelIndex": 3,
+                  "status": "passed",
+                  "duration": 4997,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:37.379Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-1440-dark",
+              "projectName": "firefox-1440-dark",
+              "results": [
+                {
+                  "workerIndex": 17,
+                  "parallelIndex": 1,
+                  "status": "passed",
+                  "duration": 4692,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:47.099Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            },
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "firefox-2560-dark",
+              "projectName": "firefox-2560-dark",
+              "results": [
+                {
+                  "workerIndex": 20,
+                  "parallelIndex": 2,
+                  "status": "passed",
+                  "duration": 4985,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-11-28T20:38:56.511Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9cf180ade85b564fec9b-35c2916e004b727d4268",
+          "file": "round21.spec.ts",
+          "line": 209,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-11-28T20:38:01.284Z",
+    "duration": 61222.826,
+    "expected": 54,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

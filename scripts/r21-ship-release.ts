@@ -114,6 +114,7 @@ try {
     'migrations/0017_day_rules.sql',
   ]);
   guard();
+  productionChanged = true;
   run('Publish practice-proven production Pages and immutable assets', [
     'pages',
     'deploy',
@@ -176,6 +177,7 @@ try {
     ),
   );
   guard();
+  activated = true;
   run('Activate verified R21 Worker', [
     'versions',
     'deploy',
@@ -186,6 +188,28 @@ try {
   ]);
   activated = true;
   ts('Read-only production smoke', 'scripts/r21-smoke.ts', ['https://dibs.here']);
+  const publicProofs = await fetch('https://dibs.here/api/commitments');
+  assert.ok(publicProofs.ok);
+  assert.equal(publicProofs.headers.get('set-cookie'), null);
+  const publicData: any = await publicProofs.json();
+  assert.ok(publicData.commitments.length > 0 && publicData.commitments.length <= 8);
+  for (const p of publicData.commitments) {
+    assert.deepEqual(Object.keys(p).sort(), ['committedAt', 'commitment', 'date', 'policyDigest']);
+    assert.equal(before.find((c: any) => c.date === p.date)?.commitment, p.commitment);
+  }
+  writeFileSync(
+    dir + 'ship-public-commitments.json',
+    JSON.stringify(
+      {
+        at: new Date().toISOString(),
+        passed: true,
+        readOnly: true,
+        proofs: publicData.commitments,
+      },
+      null,
+      2,
+    ),
+  );
   assertR21ProductionWindow(Date.now(), 0);
   assert.deepEqual(snapshot(), before, 'A committed production day changed');
   ts('Capture final production IDs', 'scripts/r21-ship-state.ts', ['--released']);
@@ -210,7 +234,7 @@ try {
   console.log('PASS R21 production release and read-only smoke');
 } catch (e) {
   if (productionChanged && !activated) {
-    guard();
+    assertR21ProductionWindow(Date.now(), 0);
     const token = JSON.parse(
       execFileSync('./node_modules/.bin/wrangler', ['auth', 'token', '--json'], {
         encoding: 'utf8',
@@ -226,7 +250,7 @@ try {
     assert.ok(r.ok && result.success, 'Pre-activation Pages rollback failed');
   }
   if (activated && recoveryVersion) {
-    guard();
+    assertR21ProductionWindow(Date.now(), 0);
     run('Deploy compatible R21 recovery', [
       'versions',
       'deploy',

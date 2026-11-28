@@ -1,0 +1,63 @@
+{
+  "at": "2026-11-28T20:24:31.772Z",
+  "originalVersion": "7033e40a-7206-4fd6-b22a-81cfc5f2f3fe",
+  "days": [
+    {
+      "kind": "old",
+      "date": "2099-01-03",
+      "bonus": 100,
+      "commitment": "1f67892f81d16e00a37096b0c2317cd5d56153aacaaae0f8afa99eba68ebad80",
+      "committedAt": "2026-11-28T20:16:01.392Z",
+      "count": 3,
+      "policyDigest": null,
+      "recovery": "7411461a-dfea-4912-8afe-48e758e89405",
+      "candidate": "7411461a-dfea-4912-8afe-48e758e89405",
+      "socketClaimRequests": 4,
+      "oneWinner": true,
+      "oneStrike": true,
+      "storedScore": 155
+    },
+    {
+      "kind": "new",
+      "date": "2099-01-04",
+      "bonus": 50,
+      "commitment": "dbbb5a4add8ce7a2476f9f206ebafc943cb35b2eb9a7680d2ce803ab7e238f03",
+      "committedAt": "2026-11-28T20:21:48.113Z",
+      "count": 180,
+      "policyDigest": "193cf5102dc2296b32d7b312cd89e8d2aa4f72b1d314fcd43d11c1f98b64bf45",
+      "recovery": "d34b61fd-a429-43e6-982c-cb5ee64e0e9c",
+      "candidate": "8ce01ad4-aea9-4d65-adff-253fccb915f0",
+      "socketClaimRequests": 4,
+      "oneWinner": true,
+      "oneStrike": true,
+      "storedScore": 95
+    }
+  ],
+  "checks": [
+    "New +50 journal scores survive compatible rollback and forward; old +100 mirror remains unchanged"
+  ],
+  "passed": true,
+  "socketDiagnostics": {
+    "frames": [
+      {
+        "tab": 0,
+        "path": "/claim"
+      },
+      {
+        "tab": 1,
+        "path": "/claim"
+      },
+      {
+        "tab": 0,
+        "path": "/claim"
+      },
+      {
+        "tab": 1,
+        "path": "/claim"
+      }
+    ]
+  },
+  "isolatedObjectsCleared": true,
+  "finalVersion": "73deec88-199b-4a5e-8707-26073349d529",
+  "cleanup": "Fixture alarms stopped and sockets closed; journals retained. Existing practice object untouched."
+}

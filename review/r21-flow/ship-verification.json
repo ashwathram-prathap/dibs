@@ -1,0 +1,30 @@
+{
+  "at": "2026-11-28T20:44:59.921Z",
+  "passed": true,
+  "typecheck": true,
+  "unit": {
+    "passed": 312,
+    "failed": 0,
+    "initialFailed": 2
+  },
+  "browser": {
+    "passed": 1296,
+    "failed": 0,
+    "initialPassed": 1148,
+    "initialFailed": 148,
+    "flaky": 0
+  },
+  "matrixRuns": 1,
+  "workerSourceDigest": "1caecabcc773dffbbbdc8284e803b544ae73193733ddb706ed2351976902678e",
+  "evidence": [
+    "ship-unit-initial.json",
+    "ship-unit-repaired.json",
+    "ship-policy-final.json",
+    "ship-browser-tests.json",
+    "ship-onboarding-repaired.json",
+    "ship-firefox-isolated-probe.json",
+    "ship-firefox-repairs.json"
+  ],
+  "budget": "One full verify.sh matrix. Only failed browser specs/cases and focused changed policy specs rerun. All initial failures retained.",
+  "firefox": "macOS app-data isolated inside project via CFFIXED_USER_HOME; personal browser data untouched."
+}

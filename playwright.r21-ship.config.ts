@@ -1,3 +1,5 @@
+import { mkdirSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { defineConfig } from '@playwright/test';
 import base from './playwright.config';
 const projects: any[] = (base.projects || [])
@@ -15,6 +17,16 @@ for (const browserName of ['chromium', 'webkit'])
           viewport: { width, height: width === 320 ? 568 : width < 768 ? 844 : 900 },
         },
       });
+// macOS 27 protects the real Firefox app-data directory even with -profile.
+// Keep the test browser's app data entirely inside this project; do not use the personal profile.
+// https://github.com/microsoft/playwright/issues/42768
+if (process.platform === 'darwin') {
+  const firefoxTestData = resolve('.tmp/r21-ship/firefox-data');
+  mkdirSync(firefoxTestData, { recursive: true });
+  for (const project of projects)
+    if (project.use?.browserName === 'firefox')
+      project.use.launchOptions = { env: { ...process.env, CFFIXED_USER_HOME: firefoxTestData } };
+}
 export default defineConfig({
   testDir: 'tests/e2e',
   testMatch: [

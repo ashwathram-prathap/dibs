@@ -35,6 +35,20 @@ export class DayRegistry extends ActualDayRegistry {
     super(ctx, id ? scoped(env, id) : env);
     this.fixtureContext = ctx;
   }
+  async stopRehearsal() {
+    await this.fixtureContext.storage.deleteAlarm();
+    for (const ws of this.fixtureContext.getWebSockets()) ws.close(1000, 'Rehearsal complete');
+    return { ok: true };
+  }
+  async webSocketMessage(ws: WebSocket, message: string | ArrayBuffer) {
+    return super.webSocketMessage(ws, message);
+  }
+  webSocketClose(ws: WebSocket, code: number) {
+    return super.webSocketClose(ws, code);
+  }
+  async alarm() {
+    return super.alarm();
+  }
   async fetch(req: Request) {
     if (
       new URL(req.url).pathname === '/api/__r21/cleanup' &&
@@ -44,10 +58,7 @@ export class DayRegistry extends ActualDayRegistry {
         'Bearer ' + this.env.ADMIN_TOKEN,
       ))
     ) {
-      await this.fixtureContext.storage.deleteAlarm();
-      await this.fixtureContext.storage.deleteAll();
-      for (const ws of this.fixtureContext.getWebSockets()) ws.close(1000, 'Rehearsal complete');
-      return Response.json({ ok: true });
+      return Response.json(await this.stopRehearsal());
     }
     return super.fetch(req);
   }
@@ -61,6 +72,8 @@ export default {
         !(await constantEqual(req.headers.get('authorization') || '', 'Bearer ' + env.ADMIN_TOKEN))
       )
         return new Response('Not found', { status: 404 });
+      if (new URL(req.url).pathname === '/api/__r21/status')
+        return Response.json({ id: env.R21_REHEARSAL_ID, build: env.R21_REHEARSAL_BUILD });
       if (new URL(req.url).pathname === '/api/__r21/commit') {
         const c = await env.DB.prepare('SELECT * FROM categories WHERE id=?')
           .bind(env.R21_REHEARSAL_ID)
@@ -80,9 +93,12 @@ export default {
         });
       }
       if (new URL(req.url).pathname === '/api/__r21/cleanup') {
-        for (const id of ids) {
-          const r = await env.DAY_REGISTRY.get(env.DAY_REGISTRY.idFromName(id)).fetch(req);
-          if (!r.ok) return r;
+        try {
+          for (const id of ids) {
+            await env.DAY_REGISTRY.get(env.DAY_REGISTRY.idFromName(id)).stopRehearsal();
+          }
+        } catch (e) {
+          return Response.json({ error: String(e) }, { status: 500 });
         }
         return Response.json({ ok: true });
       }

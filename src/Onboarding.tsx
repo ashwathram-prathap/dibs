@@ -52,7 +52,13 @@ export function Onboarding({
       show();
   }, [me?.firstVisit, today != null, path]);
   useEffect(() => {
-    if (open && !ref.current?.open) ref.current?.showModal();
+    if (open && ref.current && !ref.current.open) {
+      ref.current.showModal();
+      // Start at the instructions when enlarged text needs scrolling. Focusing
+      // the final button first would scroll the heading out of view.
+      ref.current.querySelector<HTMLElement>('h2')?.focus({ preventScroll: true });
+      ref.current.scrollTop = 0;
+    }
   }, [open]);
   useEffect(() => {
     if (open) close();
@@ -101,14 +107,16 @@ export function Onboarding({
         }
       }}
     >
-      <h2 id="onboarding-title">How to play</h2>
+      <h2 id="onboarding-title" tabIndex={-1}>
+        How to play
+      </h2>
       <p>One category a night. Name something in it.</p>
       <p>If nobody has it, it's yours, and rarer answers score more.</p>
       <p>
         {MAX_CLAIMS} claims. Taken or reserved guesses cost a strike ({MAX_STRIKES} max). Typos
         never do.
       </p>
-      <button className="primary" autoFocus onClick={close}>
+      <button className="primary" onClick={close}>
         Let's play
       </button>
     </dialog>

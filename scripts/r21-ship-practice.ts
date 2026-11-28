@@ -68,7 +68,7 @@ async function currentVersion() {
 }
 const originalVersion = await currentVersion();
 const configPath = dir + 'rehearsal.json';
-function deploy(id: string, label: string) {
+async function deploy(id: string, label: string) {
   const c = {
     ...baseConfig,
     main: process.cwd() + '/scripts/r21-rehearsal-worker.ts',
@@ -87,13 +87,30 @@ function deploy(id: string, label: string) {
   }));
   writeFileSync(configPath, JSON.stringify(c));
   run('Deploy isolated ' + id + ' ' + label, ['deploy', '-c', configPath]);
+  await expect
+    .poll(
+      async () => {
+        const r = await fetch(origin + '/api/__r21/status', {
+          method: 'POST',
+          headers: { authorization: 'Bearer ' + vars.ADMIN_TOKEN, origin },
+        });
+        if (!r.ok) return false;
+        const d: any = await r.json();
+        return d.id === id && d.build === label;
+      },
+      { timeout: 45000 },
+    )
+    .toBe(true);
 }
 async function admin(path: string) {
   const r = await fetch(origin + path, {
     method: 'POST',
     headers: { authorization: 'Bearer ' + vars.ADMIN_TOKEN, origin },
   });
-  assert.ok(r.ok, `Harness ${path} failed: ${r.status}`);
+  assert.ok(
+    r.ok,
+    `Harness ${path} failed: ${r.status} ${r.ok ? '' : (await r.text()).slice(0, 250)}`,
+  );
   return r.json() as any;
 }
 const summary: any = {
@@ -142,7 +159,7 @@ try {
     ['new', '2099-01-04', 50],
   ] as const) {
     const id = 'r21-ship-' + kind + '-v2';
-    deploy(id, 'recovery');
+    await deploy(id, 'recovery');
     const recovery = await currentVersion();
     const opens = new Date(Date.now() + 30000).toISOString();
     sql(
@@ -153,7 +170,7 @@ try {
     assert.equal(committed.count, kind === 'old' ? 3 : 180);
     const drop = sql(`SELECT drop_at FROM categories WHERE id=${quote(id)}`)[0].drop_at;
     assert.ok(Date.parse(committed.committedAt) < Date.parse(drop));
-    if (kind === 'new') deploy(id, 'candidate');
+    if (kind === 'new') await deploy(id, 'candidate');
     const candidate = await currentVersion();
     const browser = await chromium.launch();
     browsers.push(browser);
@@ -166,6 +183,17 @@ try {
         }),
       ),
     );
+    for (const c of contexts)
+      await c.addInitScript(() => {
+        const Native = window.WebSocket;
+        (window as any).__r21Sockets = [];
+        window.WebSocket = class extends Native {
+          constructor(url: string | URL, protocols?: string | string[]) {
+            super(url, protocols);
+            (window as any).__r21Sockets.push(this);
+          }
+        };
+      });
     const pages = await Promise.all(contexts.map((c) => c.newPage()));
     const frames: any[] = [];
     pages.forEach((p, i) =>
@@ -186,6 +214,13 @@ try {
       const start = p.getByRole('button', { name: /start playing|got it|let.s play/i });
       if (await start.isVisible()) await start.click();
     }
+    for (const p of pages)
+      await expect
+        .poll(
+          () => p.evaluate(() => (window as any).__r21Sockets.some((s: any) => s.readyState === 1)),
+          { timeout: 30000 },
+        )
+        .toBe(true);
     const golden = sql(
       `SELECT a.display FROM daily_specials s,json_each(s.golden_json) g JOIN answers a ON a.id=g.value WHERE s.category_id=${quote(id)} AND NOT EXISTS(SELECT 1 FROM r17_files f,json_each(f.data,'$.file.claims') c WHERE f.category_id=s.category_id AND json_extract(c.value,'$.answer_id')=g.value) LIMIT 1;`,
     )[0]?.display;
@@ -222,9 +257,45 @@ try {
     assert.ok(states[winner].file.claims[0].golden);
     assert.equal(states[loser].file.dibs, 0);
     await expect(pages[winner].locator('.compact-payoff')).toContainText(`${bonus} golden bonus`);
+    // The first verification can legitimately reconnect an anonymous socket after
+    // bootstrap sets its cookie. Exercise two claims after both identities attach.
+    for (const p of pages)
+      await expect
+        .poll(
+          () => p.evaluate(() => (window as any).__r21Sockets.some((s: any) => s.readyState === 1)),
+          { timeout: 30000 },
+        )
+        .toBe(true);
+    const nextGolden = sql(
+      `SELECT a.display FROM daily_specials s,json_each(s.golden_json) g JOIN answers a ON a.id=g.value WHERE s.category_id=${quote(id)} AND a.display<>${quote(golden)} AND NOT EXISTS(SELECT 1 FROM r17_files f,json_each(f.data,'$.file.claims') c WHERE f.category_id=s.category_id AND json_extract(c.value,'$.answer_id')=g.value) LIMIT 1;`,
+    )[0]?.display;
+    assert.ok(nextGolden, 'Second practice golden required for attached sockets');
+    await Promise.all(
+      pages.map(async (p) => {
+        await p.locator('#answer').fill(nextGolden);
+        await p.getByRole('button', { name: 'CALL DIBS', exact: true }).click();
+      }),
+    );
+    await expect
+      .poll(
+        async () =>
+          Promise.all(
+            pages.map((p) =>
+              p.evaluate(async () => {
+                const d = await (await fetch('/api/me')).json();
+                return d.file.dibs + d.file.strikes;
+              }),
+            ),
+          ).then((a) => a.reduce((n, x) => n + x, 0)),
+        { timeout: 60000 },
+      )
+      .toBe(4);
+    await admin('/api/admin/r17-flush');
+    summary.socketDiagnostics = { frames: frames.map((f) => ({ tab: f.tab, path: f.path })) };
     assert.ok(frames.length >= 2, 'Both tabs must submit through hosted sockets');
     await pages[winner].screenshot({ path: out + `ship-${kind}-golden.png`, fullPage: true });
-    const stable = states[winner].file.claims.map((c: any) => ({
+    const finalState = await pages[winner].evaluate(async () => (await fetch('/api/me')).json());
+    const stable = finalState.file.claims.map((c: any) => ({
       id: c.id,
       points: c.points,
       bonus: c.bonus,
@@ -286,6 +357,9 @@ try {
     for (const c of contexts) await c.close();
   }
   summary.passed = true;
+} catch (e) {
+  summary.error = String(e);
+  throw e;
 } finally {
   for (const b of browsers) await b.close();
   if (installed) {

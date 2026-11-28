@@ -8446,3 +8446,17 @@ html.low-power .claim-slots .slot-stamp {
     opacity: 0;
   }
 }
+
+/* The passive heading is the modal's initial reading position, not an action. */
+.onboarding-dialog h2:focus {
+  outline: none;
+}
+@media (max-width: 360px) and (max-height: 640px) {
+  .onboarding-dialog {
+    padding: 16px;
+  }
+  .onboarding-dialog h2,
+  .onboarding-dialog p {
+    margin-bottom: 12px;
+  }
+}

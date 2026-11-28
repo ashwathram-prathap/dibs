@@ -1,0 +1,23 @@
+PASS typecheck
+FAIL unit (log: .tmp/verify/unit.log)
+  unit: 308 passed, 2 failed
+  x auto-picks empty and failed days at 48 hours, builds uploaded recipes and seals commitments
+  x removes an unplayed future day metadata and retains archived claims and certificates without index assets
+FAIL e2e (log: .tmp/verify/e2e.log)
+  e2e: 1148 passed, 148 failed, 0 flaky
+  x full filing, certificate, sharing and public record [firefox-1280-light]
+  x full filing, certificate, sharing and public record [firefox-1440-light]
+  x full filing, certificate, sharing and public record [firefox-2560-light]
+  x full filing, certificate, sharing and public record [firefox-1280-dark]
+  x full filing, certificate, sharing and public record [firefox-1440-dark]
+  x full filing, certificate, sharing and public record [firefox-2560-dark]
+  x five strikes close the file and invalid entries cost nothing [firefox-1280-light]
+  x five strikes close the file and invalid entries cost nothing [firefox-1440-light]
+  x five strikes close the file and invalid entries cost nothing [firefox-2560-light]
+  x five strikes close the file and invalid entries cost nothing [firefox-1280-dark]
+  x five strikes close the file and invalid entries cost nothing [firefox-1440-dark]
+  x five strikes close the file and invalid entries cost nothing [firefox-2560-dark]
+  x keyboard-only play, announcements and 200 percent zoom [firefox-1280-light]
+  x keyboard-only play, announcements and 200 percent zoom [firefox-1440-light]
+  x keyboard-only play, announcements and 200 percent zoom [firefox-2560-light]
+SOME FAILED Sat 15:29
